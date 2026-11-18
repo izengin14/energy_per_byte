@@ -1,0 +1,34 @@
+Peak formula check: 100 percent utilization at 3200 MHz gives 204800000000.000000 byte/s.
+Transfers applied to the recorded frequency: 2 (clock, source: emc lock file).
+tegrastats rows have no frequency field; lock value 3199.000 MHz classified as clock, TRANSFERS_PER_CLOCK=2
+the frequency looks like a clock (about 3200), not a data rate (about 6400)
+Idle VDDQ power baseline 0.41857971 W from 1 idle runs.
+The VDDQ rail also feeds the always-on domain, so the idle power is subtracted.
+Energy per byte is the average, across kernel iterations, of
+  (mean VDDQ power in the iteration minus idle VDDQ power) times duration, divided by bytes.
+Nominal bytes and write-allocate corrected bytes are both reported.
+
+memory controller bandwidth was still highest at the top intensity, so saturation inside the measured range was not observed
+
+Control check (energy per byte should not differ from the victim alone):
+energy per byte, nominal bytes: victim alone mean 9.0068606e-11 (n=1), victim plus compute-bound contender mean 8.9893758e-11 (n=1)
+  victim alone 95 percent confidence interval  to 
+  compute-bound contender 95 percent confidence interval  to 
+  Welch test not run (need two samples on each side)
+energy per byte, write-allocate corrected bytes: victim alone mean 6.4247276e-11 (n=1), victim plus compute-bound contender mean 6.412714e-11 (n=1)
+  victim alone 95 percent confidence interval  to 
+  compute-bound contender 95 percent confidence interval  to 
+  Welch test not run (need two samples on each side)
+
+Contention estimate is in contention.csv.
+It compares memory controller bandwidth with both running to the sum of the two alone.
+
+Perf events:
+000_contender_100_rep0: perf binary not found; no perf events recorded; perf stat not started
+001_both_100_rep0: perf binary not found; no perf events recorded; perf stat not started
+002_compute_control_na_rep0: perf binary not found; no perf events recorded; perf stat not started
+003_idle_na_rep0: perf binary not found; no perf events recorded
+004_victim_na_rep0: perf binary not found; no perf events recorded; perf stat not started
+Perf rows are event counts on the same timestamps. They are not converted to bytes, because a bytes-per-event factor was not measured.
+
+Summary table: summary.csv. Dose-response figure: dose_response.png.

@@ -1,0 +1,10 @@
+condition=victim
+intensity_percent=na
+repetition=0
+victim_core=0
+contender_core=4
+victim_argv=['taskset', '-c', '0', '/home/izengin/energy_per_byte/stream_per_iter', '--ntimes', '1', '--array-size', '8000000', '--min-seconds', '2.0', '--threads', '1', '--cpu', '0', '--output', 'data/smoke/runs/004_victim_na_rep0/victim.csv']
+contender_argv=
+seed=1
+capture_ok=1
+emc_hz=3199000000

@@ -1,0 +1,16 @@
+vddq_power_W_mean=0.39899028
+vddq_power_W_pstdev=0.18611922
+samples=177
+shunt_uohm=2000
+one_count_W=0.10031819
+temperature CPU-therm 40500
+temperature GPU-therm -256000
+temperature Tdiode_tegra 31000
+temperature CV0-therm -256000
+temperature CV1-therm -256000
+temperature CV2-therm -256000
+temperature SOC0-therm 39343
+temperature SOC1-therm 38468
+temperature SOC2-therm 38093
+temperature tj-therm 40625
+temperature Tboard_tegra 30000

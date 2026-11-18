@@ -1,0 +1,2 @@
+average copy bytes_per_s_nominal=1401764517.454529 bytes_per_s_wa=2102646776.181793 passes=63
+calibrated_pass_seconds=0.038311210 busy_wait_seconds=0.344800890 intensity=10

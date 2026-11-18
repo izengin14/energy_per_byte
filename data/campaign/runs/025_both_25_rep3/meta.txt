@@ -1,0 +1,10 @@
+condition=both
+intensity_percent=25
+repetition=3
+victim_core=0
+contender_core=4
+victim_argv=['taskset', '-c', '0', '/home/izengin/energy_per_byte/stream_per_iter', '--ntimes', '1', '--array-size', '20000000', '--min-seconds', '6.0', '--threads', '1', '--cpu', '0', '--output', 'data/campaign/runs/025_both_25_rep3/victim.csv']
+contender_argv=['taskset', '-c', '4', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '25', '--seconds', '32.0', '--bytes', '268435456', '--cpu', '4', '--output', 'data/campaign/runs/025_both_25_rep3/contender.csv']
+seed=7
+capture_ok=1
+emc_hz=3199000000

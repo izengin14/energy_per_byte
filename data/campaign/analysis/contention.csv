@@ -1,0 +1,5 @@
+intensity_percent,memory_controller_bandwidth_victim_alone,memory_controller_bandwidth_contender_alone,memory_controller_bandwidth_victim_plus_contender,sum_of_alone,victim_plus_contender_over_sum
+10,1.2419118e+10,1.670059e+09,1.3810466e+10,1.4089177e+10,0.98021805
+25,1.2419118e+10,3.6725402e+09,1.5773581e+10,1.6091658e+10,0.98023341
+50,1.2419118e+10,7.0071466e+09,1.9008856e+10,1.9426265e+10,0.97851316
+100,1.2419118e+10,1.3691983e+10,2.5365292e+10,2.6111101e+10,0.97143708

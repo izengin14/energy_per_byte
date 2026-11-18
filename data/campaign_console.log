@@ -1,0 +1,124 @@
+peak formula at 3200 MHz and 100 percent: 204800000000.000000 byte/s
+idle tegrastats lines: 8
+idle EMC field: EMC_FREQ 0%
+idle tegrastats did not include a frequency, so the lock file is used
+lock file /sys/kernel/nvpmodel_emc_cap/emc = 3199000000 Hz (3199.000 MHz)
+EMC lock file looks like a clock (about 3200), not a data rate (about 6400)
+TRANSFERS_PER_CLOCK = 2
+inspection done: kind=clock TRANSFERS_PER_CLOCK=2
+waiting until the memory rail is quiet after the inspection load
+baseline window 0.4517 W pstdev 0.1951 W
+baseline window 0.3200 W pstdev 0.0444 W
+idle VDDQ 0.3200 W (pstdev 0.0444, one count 0.1003 W)
+seed=7 runs=55
+settle before 000_both_100_rep2
+run 000_both_100_rep2
+settle before 001_contender_10_rep2
+run 001_contender_10_rep2
+settle before 002_idle_na_rep1
+run 002_idle_na_rep1
+settle before 003_idle_na_rep2
+run 003_idle_na_rep2
+settle before 004_both_10_rep4
+run 004_both_10_rep4
+settle before 005_both_50_rep2
+run 005_both_50_rep2
+settle before 006_idle_na_rep0
+run 006_idle_na_rep0
+settle before 007_contender_10_rep3
+run 007_contender_10_rep3
+settle before 008_both_10_rep3
+run 008_both_10_rep3
+settle before 009_compute_control_na_rep1
+run 009_compute_control_na_rep1
+settle before 010_both_50_rep4
+run 010_both_50_rep4
+settle before 011_compute_control_na_rep0
+run 011_compute_control_na_rep0
+settle before 012_contender_100_rep0
+run 012_contender_100_rep0
+settle before 013_both_25_rep1
+run 013_both_25_rep1
+settle before 014_contender_100_rep4
+run 014_contender_100_rep4
+settle before 015_idle_na_rep3
+run 015_idle_na_rep3
+settle before 016_contender_100_rep1
+run 016_contender_100_rep1
+settle before 017_both_100_rep3
+run 017_both_100_rep3
+settle before 018_both_100_rep4
+run 018_both_100_rep4
+settle before 019_victim_na_rep4
+run 019_victim_na_rep4
+settle before 020_contender_50_rep1
+run 020_contender_50_rep1
+settle before 021_contender_10_rep4
+run 021_contender_10_rep4
+settle before 022_compute_control_na_rep3
+run 022_compute_control_na_rep3
+settle before 023_contender_25_rep4
+run 023_contender_25_rep4
+settle before 024_victim_na_rep1
+run 024_victim_na_rep1
+settle before 025_both_25_rep3
+run 025_both_25_rep3
+settle before 026_contender_50_rep2
+run 026_contender_50_rep2
+settle before 027_victim_na_rep0
+run 027_victim_na_rep0
+settle before 028_both_50_rep1
+run 028_both_50_rep1
+settle before 029_contender_100_rep2
+run 029_contender_100_rep2
+settle before 030_compute_control_na_rep4
+run 030_compute_control_na_rep4
+settle before 031_both_10_rep1
+run 031_both_10_rep1
+settle before 032_both_50_rep0
+run 032_both_50_rep0
+settle before 033_idle_na_rep4
+run 033_idle_na_rep4
+settle before 034_contender_50_rep3
+run 034_contender_50_rep3
+settle before 035_both_50_rep3
+run 035_both_50_rep3
+settle before 036_contender_25_rep1
+run 036_contender_25_rep1
+settle before 037_both_25_rep4
+run 037_both_25_rep4
+settle before 038_contender_25_rep2
+run 038_contender_25_rep2
+settle before 039_both_25_rep2
+run 039_both_25_rep2
+settle before 040_both_25_rep0
+run 040_both_25_rep0
+settle before 041_contender_10_rep0
+run 041_contender_10_rep0
+settle before 042_contender_10_rep1
+run 042_contender_10_rep1
+settle before 043_compute_control_na_rep2
+run 043_compute_control_na_rep2
+settle before 044_contender_50_rep4
+run 044_contender_50_rep4
+settle before 045_contender_25_rep3
+run 045_contender_25_rep3
+settle before 046_victim_na_rep2
+run 046_victim_na_rep2
+settle before 047_contender_50_rep0
+run 047_contender_50_rep0
+settle before 048_victim_na_rep3
+run 048_victim_na_rep3
+settle before 049_contender_25_rep0
+run 049_contender_25_rep0
+settle before 050_both_10_rep0
+run 050_both_10_rep0
+settle before 051_contender_100_rep3
+run 051_contender_100_rep3
+settle before 052_both_10_rep2
+run 052_both_10_rep2
+settle before 053_both_100_rep0
+run 053_both_100_rep0
+settle before 054_both_100_rep1
+run 054_both_100_rep1
+campaign complete: data/campaign

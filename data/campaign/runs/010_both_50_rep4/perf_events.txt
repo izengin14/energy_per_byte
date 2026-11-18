@@ -1,0 +1,2 @@
+perf binary not found; no perf events recorded; perf stat not started
+no perf interval rows were parsed

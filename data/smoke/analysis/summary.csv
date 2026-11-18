@@ -1,0 +1,6 @@
+condition,intensity_percent,repetitions,victim_bandwidth_mean,victim_bandwidth_ci95_low,victim_bandwidth_ci95_high,memory_controller_bandwidth_mean,memory_controller_bandwidth_ci95_low,memory_controller_bandwidth_ci95_high,vddq_power_W_mean,vddq_power_W_ci95_low,vddq_power_W_ci95_high,energy_per_byte_nominal_mean,energy_per_byte_nominal_ci95_low,energy_per_byte_nominal_ci95_high,energy_per_byte_write_allocate_mean,energy_per_byte_write_allocate_ci95_low,energy_per_byte_write_allocate_ci95_high
+both,100,1,1.2357368e+10,,,2.3239136e+10,,,2.1677266,,,1.426472e-10,,,1.0163454e-10,,
+compute_control,,1,1.274375e+10,,,1.1301503e+10,,,1.5534943,,,8.9893758e-11,,,6.412714e-11,,
+contender,100,1,,,,1.2220812e+10,,,1.5312902,,,7.9005862e-11,,,5.2670575e-11,,
+idle,,1,,,,2.56128e+08,,,0.41857971,,,,,,,,
+victim,,1,1.2741845e+10,,,1.1094592e+10,,,1.5558714,,,9.0068606e-11,,,6.4247276e-11,,

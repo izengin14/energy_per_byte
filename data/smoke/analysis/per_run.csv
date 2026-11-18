@@ -1,0 +1,6 @@
+run,condition,intensity_percent,repetition,subject,bandwidth_nominal,bandwidth_write_allocate,memory_controller_bandwidth,memory_controller_source,memory_controller_samples,vddq_power_W,energy_per_byte_nominal,energy_per_byte_write_allocate
+000_contender_100_rep0,contender,100,0,contender,1.4069337e+10,2.1104006e+10,1.2220812e+10,activity_over_clock_khz,158,1.5312902,7.9005862e-11,5.2670575e-11
+001_both_100_rep0,both,100,0,victim,1.2357368e+10,1.7585994e+10,2.3239136e+10,activity_over_clock_khz,159,2.1677266,1.426472e-10,1.0163454e-10
+002_compute_control_na_rep0,compute_control,,0,victim,1.274375e+10,1.8136235e+10,1.1301503e+10,activity_over_clock_khz,159,1.5534943,8.9893758e-11,6.412714e-11
+003_idle_na_rep0,idle,,0,none,,,2.56128e+08,activity_over_clock_khz,155,0.41857971,,
+004_victim_na_rep0,victim,,0,victim,1.2741845e+10,1.8132706e+10,1.1094592e+10,activity_over_clock_khz,159,1.5558714,9.0068606e-11,6.4247276e-11

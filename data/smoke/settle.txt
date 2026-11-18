@@ -1,0 +1,60 @@
+settle t=3.0 power_W=0.323462 limit_W=0.957348
+settle_temperature CPU-therm 40531
+settle_temperature GPU-therm -256000
+settle_temperature Tdiode_tegra 31000
+settle_temperature CV0-therm -256000
+settle_temperature CV1-therm -256000
+settle_temperature CV2-therm -256000
+settle_temperature SOC0-therm 39187
+settle_temperature SOC1-therm 38406
+settle_temperature SOC2-therm 38062
+settle_temperature tj-therm 40531
+settle_temperature Tboard_tegra 30000
+settle t=3.0 power_W=0.511724 limit_W=0.957348
+settle_temperature CPU-therm 40750
+settle_temperature GPU-therm -256000
+settle_temperature Tdiode_tegra 31250
+settle_temperature CV0-therm -256000
+settle_temperature CV1-therm -256000
+settle_temperature CV2-therm -256000
+settle_temperature SOC0-therm 39312
+settle_temperature SOC1-therm 38531
+settle_temperature SOC2-therm 38218
+settle_temperature tj-therm 40750
+settle_temperature Tboard_tegra 30000
+settle t=3.0 power_W=0.548112 limit_W=0.957348
+settle_temperature CPU-therm 40968
+settle_temperature GPU-therm -256000
+settle_temperature Tdiode_tegra 31500
+settle_temperature CV0-therm -256000
+settle_temperature CV1-therm -256000
+settle_temperature CV2-therm -256000
+settle_temperature SOC0-therm 39468
+settle_temperature SOC1-therm 38843
+settle_temperature SOC2-therm 38468
+settle_temperature tj-therm 41062
+settle_temperature Tboard_tegra 31000
+settle t=3.0 power_W=0.404067 limit_W=0.957348
+settle_temperature CPU-therm 41125
+settle_temperature GPU-therm -256000
+settle_temperature Tdiode_tegra 31500
+settle_temperature CV0-therm -256000
+settle_temperature CV1-therm -256000
+settle_temperature CV2-therm -256000
+settle_temperature SOC0-therm 39531
+settle_temperature SOC1-therm 38906
+settle_temperature SOC2-therm 38593
+settle_temperature tj-therm 41125
+settle_temperature Tboard_tegra 31000
+settle t=3.0 power_W=0.321587 limit_W=0.957348
+settle_temperature CPU-therm 41000
+settle_temperature GPU-therm -256000
+settle_temperature Tdiode_tegra 31500
+settle_temperature CV0-therm -256000
+settle_temperature CV1-therm -256000
+settle_temperature CV2-therm -256000
+settle_temperature SOC0-therm 39531
+settle_temperature SOC1-therm 38906
+settle_temperature SOC2-therm 38562
+settle_temperature tj-therm 40937
+settle_temperature Tboard_tegra 31000

@@ -1,0 +1,10 @@
+condition=contender
+intensity_percent=50
+repetition=2
+victim_core=0
+contender_core=4
+victim_argv=
+contender_argv=['taskset', '-c', '4', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '50', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '4', '--output', 'data/campaign/runs/026_contender_50_rep2/contender.csv']
+seed=7
+capture_ok=1
+emc_hz=3199000000

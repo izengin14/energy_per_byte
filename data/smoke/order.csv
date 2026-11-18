@@ -1,0 +1,6 @@
+index,condition,intensity_percent,repetition,seed
+0,contender,100,0,1
+1,both,100,0,1
+2,compute_control,,0,1
+3,idle,,0,1
+4,victim,,0,1

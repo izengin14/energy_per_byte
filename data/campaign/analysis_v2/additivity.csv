@@ -1,0 +1,5 @@
+label,intensity_percent,contender_cores,gpu,memory_controller_bandwidth_victim_alone,memory_controller_bandwidth_contender_alone,memory_controller_bandwidth_both,sum_of_alone,both_over_sum_of_alone
+1 core at 10 percent,10,1,0,1.2853736e+10,1.6170766e+09,1.4224431e+10,1.4470813e+10,0.98297391
+1 core at 25 percent,25,1,0,1.2853736e+10,3.7098835e+09,1.6248404e+10,1.656362e+10,0.98096937
+1 core at 50 percent,50,1,0,1.2853736e+10,7.1926439e+09,1.9580636e+10,2.004638e+10,0.9767667
+1 core at 100 percent,100,1,0,1.2853736e+10,1.4171896e+10,2.6150282e+10,2.7025632e+10,0.96761039

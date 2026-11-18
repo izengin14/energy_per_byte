@@ -1,0 +1,10 @@
+condition=idle
+intensity_percent=na
+repetition=3
+victim_core=0
+contender_core=4
+victim_argv=
+contender_argv=
+seed=7
+capture_ok=1
+emc_hz=3199000000
