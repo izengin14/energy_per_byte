@@ -1,0 +1,6 @@
+source=EMC lock file
+kind=clock
+TRANSFERS_PER_CLOCK=2
+named_constant_for_a_clock=2
+emc_lock_hz=3199000000
+peak_byte_per_s=204800000000.000000

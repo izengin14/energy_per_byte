@@ -356,9 +356,12 @@ def label_of(kind, cores, gpu, intensity, condition):
     if kind == "compute":
         return "compute bound"
     parts = []
-    if cores:
-        parts.append("%d core%s" % (cores, "" if cores == 1 else "s"))
-    if gpu:
+    core_word = "%d core%s" % (cores, "" if cores == 1 else "s") if cores else ""
+    if cores and gpu:
+        parts.append(core_word + " plus graphics processor")
+    elif cores:
+        parts.append(core_word)
+    elif gpu:
         parts.append("graphics processor")
     if intensity is not None:
         parts.append("at %d percent" % intensity)
@@ -479,6 +482,24 @@ def yerr_from_ci(mean, lo, hi):
     return [low, high]
 
 
+def place_labels(ax, points, xs, ys):
+    xmin = min(xs)
+    xmax = max(xs)
+    span = xmax - xmin if xmax > xmin else 1.0
+    order = sorted(range(len(xs)), key=lambda i: (xs[i], ys[i]))
+    for rank, i in enumerate(order):
+        on_right = (xs[i] - xmin) / span > 0.72
+        ax.annotate(
+            points[i]["label"],
+            (xs[i], ys[i]),
+            textcoords="offset points",
+            xytext=(-8 if on_right else 8, 18 - (rank % 5) * 16),
+            fontsize=7,
+            ha="right" if on_right else "left",
+            clip_on=False,
+        )
+
+
 def plot_figures(path1, path2, points):
     import matplotlib
     matplotlib.use("Agg")
@@ -500,7 +521,7 @@ def plot_figures(path1, path2, points):
     nlo = [p["naive_energy_per_byte"][1] for p in points]
     nhi = [p["naive_energy_per_byte"][2] for p in points]
 
-    fig, ax_slow = plt.subplots(figsize=(8.6, 5.4))
+    fig, ax_slow = plt.subplots(figsize=(10.2, 6.2))
     ax_energy = ax_slow.twinx()
     ax_slow.errorbar(
         xs, slow, xerr=yerr_from_ci(xs, xlo, xhi), yerr=yerr_from_ci(slow, slo, shi),
@@ -517,15 +538,14 @@ def plot_figures(path1, path2, points):
     ax_slow.set_title("Victim slowdown and system energy per byte")
     left_h, left_l = ax_slow.get_legend_handles_labels()
     right_h, right_l = ax_energy.get_legend_handles_labels()
-    for point, x, y in zip(points, xs, slow):
-        ax_slow.annotate(point["label"], (x, y), textcoords="offset points", xytext=(5, 5), fontsize=7)
+    place_labels(ax_slow, points, xs, slow)
     ax_slow.legend(left_h + right_h, left_l + right_l, loc="best", fontsize=8)
     fig.text(0.01, 0.01, "Error bars are the 95 percent confidence interval. Each point is one configuration.", fontsize=8)
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(path1, dpi=140)
     plt.close(fig)
 
-    fig, ax = plt.subplots(figsize=(8.6, 5.4))
+    fig, ax = plt.subplots(figsize=(10.2, 6.2))
     ax.errorbar(
         xs, attributed, xerr=yerr_from_ci(xs, xlo, xhi), yerr=yerr_from_ci(attributed, alo, ahi),
         fmt="o", color="C0", label="victim-attributed energy per byte")
@@ -537,6 +557,7 @@ def plot_figures(path1, path2, points):
     ax.set_xlabel("memory controller bandwidth (byte per second)")
     ax.set_ylabel("energy per byte (joule per byte)")
     ax.set_title("Victim-attributed and naive energy per byte")
+    place_labels(ax, points, xs, naive)
     ax.legend(loc="best", fontsize=8)
     fig.text(0.01, 0.01, "Error bars are the 95 percent confidence interval. Naive divides all rail energy by the victim bytes.", fontsize=8)
     fig.tight_layout(rect=(0, 0.04, 1, 1))

@@ -1,0 +1,15 @@
+settled=1
+wait_s=3.016
+vddq_power_W=0.34586514
+baseline_W=0.31210667
+temperature CPU-therm 47156
+temperature GPU-therm -256000
+temperature Tdiode_tegra 38000
+temperature CV0-therm -256000
+temperature CV1-therm -256000
+temperature CV2-therm -256000
+temperature SOC0-therm 46156
+temperature SOC1-therm 45718
+temperature SOC2-therm 45156
+temperature tj-therm 47343
+temperature Tboard_tegra 38000

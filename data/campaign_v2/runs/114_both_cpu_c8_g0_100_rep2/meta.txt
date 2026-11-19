@@ -1,0 +1,16 @@
+condition=both
+contender_kind=cpu
+contender_cores=8
+gpu=0
+intensity_percent=100
+repetition=2
+victim_core=0
+contender_core_list=11 10 9 8 7 6 5 4
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=['taskset', '-c', '0', '/home/izengin/energy_per_byte/stream_per_iter', '--ntimes', '1', '--array-size', '20000000', '--min-seconds', '4.0', '--threads', '1', '--cpu', '0', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/victim.csv']
+contender_argv=[['taskset', '-c', '11', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '11', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_11.csv'], ['taskset', '-c', '10', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '10', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_10.csv'], ['taskset', '-c', '9', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '9', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_9.csv'], ['taskset', '-c', '8', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '8', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_8.csv'], ['taskset', '-c', '7', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '7', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_7.csv'], ['taskset', '-c', '6', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '6', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_6.csv'], ['taskset', '-c', '5', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '5', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_5.csv'], ['taskset', '-c', '4', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '24.0', '--bytes', '268435456', '--cpu', '4', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/114_both_cpu_c8_g0_100_rep2/contender_cpu_4.csv']]
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

@@ -1,0 +1,16 @@
+condition=compute_control
+contender_kind=compute
+contender_cores=1
+gpu=0
+intensity_percent=100
+repetition=8
+victim_core=0
+contender_core_list=11
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=['taskset', '-c', '0', '/home/izengin/energy_per_byte/stream_per_iter', '--ntimes', '1', '--array-size', '20000000', '--min-seconds', '4.0', '--threads', '1', '--cpu', '0', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/035_compute_control_compute_c1_g0_100_rep8/victim.csv']
+contender_argv=[['taskset', '-c', '11', '/home/izengin/energy_per_byte/compute_kernel', '--seconds', '24.0', '--cpu', '11', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/035_compute_control_compute_c1_g0_100_rep8/contender_compute.csv']]
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

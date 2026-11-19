@@ -1,0 +1,16 @@
+condition=idle
+contender_kind=none
+contender_cores=0
+gpu=0
+intensity_percent=na
+repetition=2
+victim_core=0
+contender_core_list=
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=
+contender_argv=
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

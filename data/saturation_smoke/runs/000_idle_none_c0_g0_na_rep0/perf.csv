@@ -1,0 +1,2 @@
+# perf binary not found; no perf events recorded
+mono_ns,interval_s,value,event

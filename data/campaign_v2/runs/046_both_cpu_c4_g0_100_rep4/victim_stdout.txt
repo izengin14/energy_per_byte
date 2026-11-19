@@ -1,0 +1,11 @@
+based on a variant of the STREAM benchmark code
+array_size=20000000 element_bytes=8 bytes_per_array=160000000
+largest_cache_bytes=2097152
+ntimes=1 min_seconds=4.000 threads=1
+rates below are averages of per-iteration rows
+average over 1 iterations
+average Copy bytes_per_s_nominal=13239320189.580166 bytes_per_s_wa=19858980284.370247
+average Scale bytes_per_s_nominal=13215075342.491831 bytes_per_s_wa=19822613013.737747
+average Add bytes_per_s_nominal=11293044146.365242 bytes_per_s_wa=15057392195.153656
+average Triad bytes_per_s_nominal=11268234619.320452 bytes_per_s_wa=15024312825.760603
+validation passed

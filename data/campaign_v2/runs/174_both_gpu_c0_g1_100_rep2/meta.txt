@@ -1,0 +1,16 @@
+condition=both
+contender_kind=gpu
+contender_cores=0
+gpu=1
+intensity_percent=100
+repetition=2
+victim_core=0
+contender_core_list=
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=['taskset', '-c', '0', '/home/izengin/energy_per_byte/stream_per_iter', '--ntimes', '1', '--array-size', '20000000', '--min-seconds', '4.0', '--threads', '1', '--cpu', '0', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/174_both_gpu_c0_g1_100_rep2/victim.csv']
+contender_argv=[['taskset', '-c', '1', '/home/izengin/energy_per_byte/gpu_bw', '--intensity', '100', '--seconds', '24.0', '--bytes', '536870912', '--cpu', '1', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/174_both_gpu_c0_g1_100_rep2/contender_gpu.csv']]
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

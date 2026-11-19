@@ -1,0 +1,16 @@
+condition=contender
+contender_kind=cpu
+contender_cores=2
+gpu=0
+intensity_percent=100
+repetition=8
+victim_core=0
+contender_core_list=11 10
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=
+contender_argv=[['taskset', '-c', '11', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '16.0', '--bytes', '268435456', '--cpu', '11', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/076_contender_cpu_c2_g0_100_rep8/contender_cpu_11.csv'], ['taskset', '-c', '10', '/home/izengin/energy_per_byte/bw_kernel', '--intensity', '100', '--seconds', '16.0', '--bytes', '268435456', '--cpu', '10', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/076_contender_cpu_c2_g0_100_rep8/contender_cpu_10.csv']]
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

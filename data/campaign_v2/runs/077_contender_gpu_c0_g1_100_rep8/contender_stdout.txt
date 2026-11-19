@@ -1,0 +1,2 @@
+average gpu_copy bytes_per_s_nominal=173790958147.062592 passes=2551
+calibrated_pass_seconds=0.024506444 busy_wait_seconds=0.000000000 intensity=100 level2_cache_bytes=4194304

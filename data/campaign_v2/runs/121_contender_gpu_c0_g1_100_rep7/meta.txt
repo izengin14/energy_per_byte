@@ -1,0 +1,16 @@
+condition=contender
+contender_kind=gpu
+contender_cores=0
+gpu=1
+intensity_percent=100
+repetition=7
+victim_core=0
+contender_core_list=
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=
+contender_argv=[['taskset', '-c', '1', '/home/izengin/energy_per_byte/gpu_bw', '--intensity', '100', '--seconds', '16.0', '--bytes', '536870912', '--cpu', '1', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/121_contender_gpu_c0_g1_100_rep7/contender_gpu.csv']]
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

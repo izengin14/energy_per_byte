@@ -1,0 +1,181 @@
+run,condition,contender_kind,contender_cores,gpu,intensity_percent,repetition,label,steady_window_s,vddq_power_W,memory_controller_bandwidth,memory_controller_source,victim_bandwidth,victim_slowdown,system_energy_per_byte,victim_attributed_energy_per_byte,naive_energy_per_byte
+000_both_cpu_c11_g0_100_rep4,both,cpu,11,0,100,4,11 cores at 100 percent,14.143169,3.91872,7.7206884e+10,activity_over_clock_khz,6.9788459e+09,0.55458176,4.5020646e-11,4.5020646e-11,4.9806285e-10
+001_both_cpu_c11_g0_100_rep3,both,cpu,11,0,100,3,11 cores at 100 percent,14.123287,3.9200934,7.7205967e+10,activity_over_clock_khz,6.9891624e+09,0.55540158,4.5038971e-11,4.5038971e-11,4.9752417e-10
+002_both_cpu_gpu_c11_g1_100_rep5,both,cpu_gpu,11,1,100,5,11 cores plus graphics processor at 100 percent,14.116631,5.3171458,1.4886113e+11,activity_over_clock_khz,4.4941743e+09,0.35713457,3.2744139e-11,3.2744139e-11,1.0845885e-09
+003_contender_compute_c1_g0_100_rep6,contender,compute,1,0,100,6,compute bound,13.965441,0.5016,2.0119861e+08,activity_over_clock_khz,,,2.9216821e-10,,
+004_contender_cpu_c4_g0_100_rep2,contender,cpu,4,0,100,2,4 cores at 100 percent,14.112456,1.90608,1.9466988e+10,activity_over_clock_khz,,,7.5166421e-11,,
+005_contender_cpu_c2_g0_100_rep5,contender,cpu,2,0,100,5,2 cores at 100 percent,14.034003,1.80576,1.9348179e+10,activity_over_clock_khz,,,7.0443004e-11,,
+006_both_gpu_c0_g1_100_rep9,both,gpu,0,1,100,9,graphics processor at 100 percent,14.073183,5.5262659,1.7329701e+11,activity_over_clock_khz,1.3187362e+10,1.0479484,2.9333742e-11,2.9333742e-11,3.8547891e-10
+007_contender_cpu_gpu_c11_g1_100_rep6,contender,cpu_gpu,11,1,100,6,11 cores plus graphics processor at 100 percent,15.442045,5.2151714,1.4788077e+11,activity_over_clock_khz,,,3.2271642e-11,,
+008_both_cpu_c8_g0_100_rep6,both,cpu,8,0,100,6,8 cores at 100 percent,14.051627,3.7985408,6.836799e+10,activity_over_clock_khz,1.5229134e+10,1.2102001,4.9083271e-11,4.9083271e-11,2.2034901e-10
+009_contender_cpu_c4_g0_100_rep3,contender,cpu,4,0,100,3,4 cores at 100 percent,14.088252,1.9729263,1.9476576e+10,activity_over_clock_khz,,,7.8561556e-11,,
+010_both_cpu_c4_g0_100_rep2,both,cpu,4,0,100,2,4 cores at 100 percent,14.114286,2.508,3.1458283e+10,activity_over_clock_khz,1.211336e+10,0.96260162,6.5648334e-11,6.5648334e-11,1.7048811e-10
+011_both_cpu_gpu_c11_g1_100_rep3,both,cpu_gpu,11,1,100,3,11 cores plus graphics processor at 100 percent,14.095767,5.4183691,1.4900119e+11,activity_over_clock_khz,4.49618e+09,0.35729395,3.3392707e-11,3.3392707e-11,1.1066178e-09
+012_contender_compute_c1_g0_100_rep4,contender,compute,1,0,100,4,compute bound,13.970133,0.50794937,2.0654052e+08,activity_over_clock_khz,,,3.1535315e-10,,
+013_both_cpu_c2_g0_100_rep0,both,cpu,2,0,100,0,2 cores at 100 percent,14.034838,2.4099633,3.1391328e+10,activity_over_clock_khz,1.209405e+10,0.96106718,6.2665306e-11,6.2665306e-11,1.6265412e-10
+014_contender_cpu_c11_g0_100_rep6,contender,cpu,11,0,100,6,11 cores at 100 percent,14.964264,3.8617343,7.6843108e+10,activity_over_clock_khz,,,4.449219e-11,,
+015_contender_cpu_c2_g0_100_rep2,contender,cpu,2,0,100,2,2 cores at 100 percent,14.035037,1.80576,1.9355453e+10,activity_over_clock_khz,,,7.0416529e-11,,
+016_contender_cpu_c2_g0_100_rep6,contender,cpu,2,0,100,6,2 cores at 100 percent,14.010471,1.80576,1.934513e+10,activity_over_clock_khz,,,7.0454105e-11,,
+017_victim_none_c0_g0_na_rep1,victim,none,0,0,,1,victim alone,14.053471,1.6443188,1.2781086e+10,activity_over_clock_khz,1.2574479e+10,0.99924497,9.4006305e-11,9.4006305e-11,9.5550894e-11
+018_both_cpu_c8_g0_100_rep7,both,cpu,8,0,100,7,8 cores at 100 percent,14.046343,3.7661138,6.8313251e+10,activity_over_clock_khz,1.5219674e+10,1.2094484,4.8647921e-11,4.8647921e-11,2.1835538e-10
+019_both_cpu_c1_g0_100_rep9,both,cpu,1,0,100,9,1 core at 100 percent,14.060994,2.20704,2.6510574e+10,activity_over_clock_khz,1.2194212e+10,0.96902663,6.654793e-11,6.654793e-11,1.4467715e-10
+020_contender_cpu_c4_g0_100_rep5,contender,cpu,4,0,100,5,4 cores at 100 percent,14.081449,1.9065849,1.9477989e+10,activity_over_clock_khz,,,7.5149889e-11,,
+021_contender_cpu_c2_g0_100_rep4,contender,cpu,2,0,100,4,2 cores at 100 percent,14.037157,1.80576,1.9346967e+10,activity_over_clock_khz,,,7.0447417e-11,,
+022_idle_none_c0_g0_na_rep8,idle,none,0,0,,8,idle,13.983468,0.42375579,1.7120871e+08,activity_over_clock_khz,,,,,
+023_both_gpu_c0_g1_100_rep7,both,gpu,0,1,100,7,graphics processor at 100 percent,14.07339,5.5339467,1.7257183e+11,activity_over_clock_khz,1.3186049e+10,1.0478441,2.9501515e-11,2.9501515e-11,3.8609978e-10
+024_both_cpu_gpu_c11_g1_100_rep7,both,cpu_gpu,11,1,100,7,11 cores plus graphics processor at 100 percent,14.061585,5.4206886,1.4873696e+11,activity_over_clock_khz,4.5181887e+09,0.3590429,3.3467621e-11,3.3467621e-11,1.1017407e-09
+025_contender_cpu_c8_g0_100_rep1,contender,cpu,8,0,100,1,8 cores at 100 percent,14.131155,2.8132353,3.8282319e+10,activity_over_clock_khz,,,6.1919423e-11,,
+026_contender_gpu_c0_g1_100_rep2,contender,gpu,0,1,100,2,graphics processor at 100 percent,14.005666,5.4084893,1.7051751e+11,activity_over_clock_khz,,,2.9121192e-11,,
+027_both_gpu_c0_g1_100_rep6,both,gpu,0,1,100,6,graphics processor at 100 percent,14.08268,5.6128015,1.7280873e+11,activity_over_clock_khz,1.3177788e+10,1.0471876,2.9917386e-11,2.9917386e-11,3.9232572e-10
+028_contender_cpu_c8_g0_100_rep9,contender,cpu,8,0,100,9,8 cores at 100 percent,14.140067,2.8132868,3.8276989e+10,activity_over_clock_khz,,,6.1929393e-11,,
+029_contender_cpu_gpu_c11_g1_100_rep2,contender,cpu_gpu,11,1,100,2,11 cores plus graphics processor at 100 percent,15.415993,5.2772837,1.4755565e+11,activity_over_clock_khz,,,3.276369e-11,,
+030_contender_cpu_c2_g0_100_rep0,contender,cpu,2,0,100,0,2 cores at 100 percent,14.030071,1.80576,1.9349872e+10,activity_over_clock_khz,,,7.0436839e-11,,
+031_both_cpu_c11_g0_100_rep6,both,cpu,11,0,100,6,11 cores at 100 percent,14.165992,4.0256,7.722589e+10,activity_over_clock_khz,6.9709808e+09,0.55395676,4.6393559e-11,4.6393559e-11,5.1395692e-10
+032_contender_cpu_c2_g0_100_rep7,contender,cpu,2,0,100,7,2 cores at 100 percent,14.027893,1.80576,1.9351957e+10,activity_over_clock_khz,,,7.042925e-11,,
+033_both_cpu_gpu_c11_g1_100_rep0,both,cpu_gpu,11,1,100,0,11 cores plus graphics processor at 100 percent,14.142606,5.4245302,1.4879597e+11,activity_over_clock_khz,4.4735251e+09,0.35549366,3.3480167e-11,3.3480167e-11,1.1135992e-09
+034_victim_none_c0_g0_na_rep0,victim,none,0,0,,0,victim alone,14.050554,1.6520454,1.2769632e+10,activity_over_clock_khz,1.2577068e+10,0.99945073,9.4695702e-11,9.4695702e-11,9.6145561e-11
+035_compute_control_compute_c1_g0_100_rep8,compute_control,compute,1,0,100,8,compute bound,14.040591,1.6501626,1.2767372e+10,activity_over_clock_khz,1.2585644e+10,1.0001323,9.4564995e-11,9.4564995e-11,9.5930443e-11
+036_compute_control_compute_c1_g0_100_rep1,compute_control,compute,1,0,100,1,compute bound,14.047404,1.6504741,1.2804733e+10,activity_over_clock_khz,1.2580894e+10,0.9997548,9.4313403e-11,9.4313403e-11,9.5991421e-11
+037_contender_gpu_c0_g1_100_rep1,contender,gpu,0,1,100,1,graphics processor at 100 percent,14.0059,5.4154403,1.710737e+11,activity_over_clock_khz,,,2.9067145e-11,,
+038_contender_cpu_c8_g0_100_rep2,contender,cpu,8,0,100,2,8 cores at 100 percent,14.143602,2.8131333,3.8300139e+10,activity_over_clock_khz,,,6.1887953e-11,,
+039_both_cpu_c11_g0_100_rep0,both,cpu,11,0,100,0,11 cores at 100 percent,14.197285,4.0256,7.7192224e+10,activity_over_clock_khz,7.1771434e+09,0.5703397,4.6413792e-11,4.6413792e-11,4.9919357e-10
+040_both_cpu_gpu_c11_g1_100_rep8,both,cpu_gpu,11,1,100,8,11 cores plus graphics processor at 100 percent,14.152629,5.4251139,1.4885312e+11,activity_over_clock_khz,4.471486e+09,0.35533162,3.3471234e-11,3.3471234e-11,1.1142376e-09
+041_victim_none_c0_g0_na_rep4,victim,none,0,0,,4,victim alone,14.048343,1.6921609,1.2792182e+10,activity_over_clock_khz,1.2578049e+10,0.99952867,9.7664711e-11,9.7664711e-11,9.932739e-11
+042_compute_control_compute_c1_g0_100_rep5,compute_control,compute,1,0,100,5,compute bound,14.051875,1.6512469,1.2769085e+10,activity_over_clock_khz,1.2575809e+10,0.99935067,9.4637224e-11,9.4637224e-11,9.6091691e-11
+043_both_cpu_c11_g0_100_rep9,both,cpu,11,0,100,9,11 cores at 100 percent,14.142632,4.0256,7.7218157e+10,activity_over_clock_khz,7.0968893e+09,0.56396222,4.6398204e-11,4.6398204e-11,5.0483863e-10
+044_both_cpu_c8_g0_100_rep3,both,cpu,8,0,100,3,8 cores at 100 percent,14.049544,3.824308,6.8370343e+10,activity_over_clock_khz,1.5228977e+10,1.2101877,4.9458459e-11,4.9458459e-11,2.2204326e-10
+045_contender_cpu_c4_g0_100_rep9,contender,cpu,4,0,100,9,4 cores at 100 percent,14.109143,2.0064,1.9498779e+10,activity_over_clock_khz,,,8.0188807e-11,,
+046_both_cpu_c4_g0_100_rep4,both,cpu,4,0,100,4,4 cores at 100 percent,14.074223,2.543978,3.1478799e+10,activity_over_clock_khz,1.2113021e+10,0.96257473,6.6748476e-11,6.6748476e-11,1.7346307e-10
+047_contender_cpu_c1_g0_100_rep8,contender,cpu,1,0,100,8,1 core at 100 percent,14.03247,1.5048,1.4514995e+10,activity_over_clock_khz,,,7.3164602e-11,,
+048_both_cpu_c1_g0_100_rep6,both,cpu,1,0,100,6,1 core at 100 percent,14.043295,2.20704,2.6493471e+10,activity_over_clock_khz,1.2207342e+10,0.97007,6.659089e-11,6.659089e-11,1.4452154e-10
+049_contender_cpu_c8_g0_100_rep6,contender,cpu,8,0,100,6,8 cores at 100 percent,14.176634,2.7914393,3.8279813e+10,activity_over_clock_khz,,,6.1354092e-11,,
+050_contender_cpu_c2_g0_100_rep1,contender,cpu,2,0,100,1,2 cores at 100 percent,14.021202,1.80576,1.936874e+10,activity_over_clock_khz,,,7.0368225e-11,,
+051_victim_none_c0_g0_na_rep6,victim,none,0,0,,6,victim alone,14.032898,1.6439614,1.2784115e+10,activity_over_clock_khz,1.2592171e+10,1.0006509,9.3956067e-11,9.3956067e-11,9.5388251e-11
+052_contender_cpu_gpu_c11_g1_100_rep3,contender,cpu_gpu,11,1,100,3,11 cores plus graphics processor at 100 percent,15.460101,5.2357906,1.4791042e+11,activity_over_clock_khz,,,3.2404575e-11,,
+053_both_cpu_c2_g0_100_rep8,both,cpu,2,0,100,8,2 cores at 100 percent,14.059197,2.4456288,3.1397318e+10,activity_over_clock_khz,1.210689e+10,0.9620875,6.3789291e-11,6.3789291e-11,1.6542751e-10
+054_both_cpu_c1_g0_100_rep2,both,cpu,1,0,100,2,1 core at 100 percent,14.063438,2.20704,2.6522539e+10,activity_over_clock_khz,1.2190305e+10,0.96871621,6.6517909e-11,6.6517909e-11,1.4472351e-10
+055_both_cpu_c4_g0_100_rep9,both,cpu,4,0,100,9,4 cores at 100 percent,14.0762,2.5116565,3.1480874e+10,activity_over_clock_khz,1.2111881e+10,0.96248409,6.5717371e-11,6.5717371e-11,1.7081082e-10
+056_contender_cpu_c11_g0_100_rep8,contender,cpu,11,0,100,8,11 cores at 100 percent,14.969507,3.8643219,7.6909018e+10,activity_over_clock_khz,,,4.4487705e-11,,
+057_contender_compute_c1_g0_100_rep5,contender,compute,1,0,100,5,compute bound,13.97062,0.50475248,1.9423721e+08,activity_over_clock_khz,,,3.1886947e-10,,
+058_both_cpu_c2_g0_100_rep2,both,cpu,2,0,100,2,2 cores at 100 percent,14.036868,2.40768,3.1387334e+10,activity_over_clock_khz,1.2091677e+10,0.96087855,6.2600534e-11,6.2600534e-11,1.6249722e-10
+059_both_cpu_gpu_c11_g1_100_rep4,both,cpu_gpu,11,1,100,4,11 cores plus graphics processor at 100 percent,14.082089,5.4195312,1.4880739e+11,activity_over_clock_khz,4.4689903e+09,0.3551333,3.3444005e-11,3.3444005e-11,1.1136106e-09
+060_contender_gpu_c0_g1_100_rep9,contender,gpu,0,1,100,9,graphics processor at 100 percent,14.002578,5.4098202,1.7038383e+11,activity_over_clock_khz,,,2.915185e-11,,
+061_contender_cpu_c8_g0_100_rep4,contender,cpu,8,0,100,4,8 cores at 100 percent,14.103784,3.1332004,4.7431537e+10,activity_over_clock_khz,,,5.6721422e-11,,
+062_contender_cpu_c4_g0_100_rep4,contender,cpu,4,0,100,4,4 cores at 100 percent,14.106254,2.0064,1.9508508e+10,activity_over_clock_khz,,,8.0148819e-11,,
+063_contender_cpu_c11_g0_100_rep5,contender,cpu,11,0,100,5,11 cores at 100 percent,14.931557,3.9239688,7.692209e+10,activity_over_clock_khz,,,4.5255565e-11,,
+064_both_cpu_c1_g0_100_rep4,both,cpu,1,0,100,4,1 core at 100 percent,14.055766,2.20704,2.6476527e+10,activity_over_clock_khz,1.2197423e+10,0.96928181,6.6633506e-11,6.6633506e-11,1.4463906e-10
+065_both_cpu_c1_g0_100_rep5,both,cpu,1,0,100,5,1 core at 100 percent,14.053017,2.20704,2.6499859e+10,activity_over_clock_khz,1.2200264e+10,0.96950757,6.6574839e-11,6.6574839e-11,1.4460538e-10
+066_idle_none_c0_g0_na_rep4,idle,none,0,0,,4,idle,13.977516,0.45051397,1.8543529e+08,activity_over_clock_khz,,,,,
+067_victim_none_c0_g0_na_rep5,victim,none,0,0,,5,victim alone,14.042109,1.6470044,1.2788228e+10,activity_over_clock_khz,1.2584363e+10,1.0000304,9.416381e-11,9.416381e-11,9.5689255e-11
+068_both_cpu_c2_g0_100_rep5,both,cpu,2,0,100,5,2 cores at 100 percent,14.060148,2.40768,3.1399983e+10,activity_over_clock_khz,1.2105683e+10,0.96199156,6.2575315e-11,6.2575315e-11,1.6230922e-10
+069_contender_cpu_c8_g0_100_rep0,contender,cpu,8,0,100,0,8 cores at 100 percent,14.125636,2.7303459,3.8292162e+10,activity_over_clock_khz,,,5.9738849e-11,,
+070_contender_cpu_c11_g0_100_rep4,contender,cpu,11,0,100,4,11 cores at 100 percent,14.932387,3.8672965,7.6913052e+10,activity_over_clock_khz,,,4.4524047e-11,,
+071_both_cpu_c1_g0_100_rep7,both,cpu,1,0,100,7,1 core at 100 percent,14.057977,2.20704,2.6497459e+10,activity_over_clock_khz,1.2195586e+10,0.9691358,6.6580868e-11,6.6580868e-11,1.4466086e-10
+072_victim_none_c0_g0_na_rep3,victim,none,0,0,,3,victim alone,14.04831,1.6488529,1.2800287e+10,activity_over_clock_khz,1.2578974e+10,0.99960223,9.421951e-11,9.421951e-11,9.5877195e-11
+073_contender_cpu_c1_g0_100_rep1,contender,cpu,1,0,100,1,1 core at 100 percent,14.01026,1.5007528,1.4603329e+10,activity_over_clock_khz,,,7.2444897e-11,,
+074_compute_control_compute_c1_g0_100_rep0,compute_control,compute,1,0,100,0,compute bound,14.056518,1.628631,1.2779432e+10,activity_over_clock_khz,1.2573471e+10,0.99916485,9.2790885e-11,9.2790885e-11,9.4310861e-11
+075_contender_cpu_c1_g0_100_rep5,contender,cpu,1,0,100,5,1 core at 100 percent,14.023389,1.4929679,1.4601388e+10,activity_over_clock_khz,,,7.1921366e-11,,
+076_contender_cpu_c2_g0_100_rep8,contender,cpu,2,0,100,8,2 cores at 100 percent,14.032978,1.80576,1.9351479e+10,activity_over_clock_khz,,,7.0430992e-11,,
+077_contender_gpu_c0_g1_100_rep8,contender,gpu,0,1,100,8,graphics processor at 100 percent,14.005238,5.3512998,1.7046621e+11,activity_over_clock_khz,,,2.8794467e-11,,
+078_contender_cpu_c4_g0_100_rep0,contender,cpu,4,0,100,0,4 cores at 100 percent,14.110303,1.9168628,1.9492344e+10,activity_over_clock_khz,,,7.5621822e-11,,
+079_both_cpu_gpu_c11_g1_100_rep9,both,cpu_gpu,11,1,100,9,11 cores plus graphics processor at 100 percent,14.168447,5.4213149,1.4893686e+11,activity_over_clock_khz,4.4429175e+09,0.35306139,3.3426909e-11,3.3426909e-11,1.1205472e-09
+080_contender_cpu_c11_g0_100_rep0,contender,cpu,11,0,100,0,11 cores at 100 percent,14.951734,3.9084878,7.689266e+10,activity_over_clock_khz,,,4.5071554e-11,,
+081_contender_cpu_c4_g0_100_rep7,contender,cpu,4,0,100,7,4 cores at 100 percent,14.101635,2.0062491,1.9488923e+10,activity_over_clock_khz,,,8.0221621e-11,,
+082_both_gpu_c0_g1_100_rep4,both,gpu,0,1,100,4,graphics processor at 100 percent,14.064375,5.6174632,1.7303154e+11,activity_over_clock_khz,1.3195591e+10,1.0486024,2.9905802e-11,2.9905802e-11,3.9214969e-10
+083_both_cpu_c11_g0_100_rep7,both,cpu,11,0,100,7,11 cores at 100 percent,14.096503,4.0256,7.729327e+10,activity_over_clock_khz,6.8252418e+09,0.54237544,4.6353115e-11,4.6353115e-11,5.2493142e-10
+084_both_cpu_c4_g0_100_rep0,both,cpu,4,0,100,0,4 cores at 100 percent,14.046467,2.5560338,3.1490812e+10,activity_over_clock_khz,1.2104123e+10,0.96186764,6.7105848e-11,6.7105848e-11,1.745866e-10
+085_both_cpu_c11_g0_100_rep8,both,cpu,11,0,100,8,11 cores at 100 percent,14.143631,4.0256,7.7246534e+10,activity_over_clock_khz,6.6252764e+09,0.52648497,4.638116e-11,4.638116e-11,5.40775e-10
+086_contender_cpu_gpu_c11_g1_100_rep7,contender,cpu_gpu,11,1,100,7,11 cores plus graphics processor at 100 percent,15.479767,5.2801972,1.4772043e+11,activity_over_clock_khz,,,3.2746865e-11,,
+087_contender_compute_c1_g0_100_rep2,contender,compute,1,0,100,2,compute bound,13.969019,0.51647538,2.0305809e+08,activity_over_clock_khz,,,3.6274951e-10,,
+088_compute_control_compute_c1_g0_100_rep2,compute_control,compute,1,0,100,2,compute bound,14.056511,1.6642,1.2768784e+10,activity_over_clock_khz,1.2571727e+10,0.99902631,9.5653892e-11,9.5653892e-11,9.7153226e-11
+089_compute_control_compute_c1_g0_100_rep3,compute_control,compute,1,0,100,3,compute bound,14.054253,1.6513771,1.2759572e+10,activity_over_clock_khz,1.2574447e+10,0.99924242,9.4717977e-11,9.4717977e-11,9.6112451e-11
+090_victim_none_c0_g0_na_rep7,victim,none,0,0,,7,victim alone,14.033539,1.6501626,1.277864e+10,activity_over_clock_khz,1.2592394e+10,1.0006686,9.4481611e-11,9.4481611e-11,9.5879024e-11
+091_contender_compute_c1_g0_100_rep1,contender,compute,1,0,100,1,compute bound,13.968683,0.5016,1.6946226e+08,activity_over_clock_khz,,,3.4688453e-10,,
+092_contender_cpu_c2_g0_100_rep9,contender,cpu,2,0,100,9,2 cores at 100 percent,14.037053,1.80576,1.9336252e+10,activity_over_clock_khz,,,7.0486454e-11,,
+093_both_cpu_c4_g0_100_rep8,both,cpu,4,0,100,8,4 cores at 100 percent,14.113786,2.5083444,3.1466164e+10,activity_over_clock_khz,1.2114844e+10,0.96271961,6.5642836e-11,6.5642836e-11,1.7049565e-10
+094_both_cpu_c11_g0_100_rep5,both,cpu,11,0,100,5,11 cores at 100 percent,14.056886,4.025568,7.7172842e+10,activity_over_clock_khz,7.0415507e+09,0.55956468,4.6425034e-11,4.6425034e-11,5.0880153e-10
+095_idle_none_c0_g0_na_rep2,idle,none,0,0,,2,idle,13.980378,0.4255518,1.6791801e+08,activity_over_clock_khz,,,,,
+096_contender_cpu_c2_g0_100_rep3,contender,cpu,2,0,100,3,2 cores at 100 percent,14.031787,1.80576,1.9339991e+10,activity_over_clock_khz,,,7.0472828e-11,,
+097_contender_cpu_gpu_c11_g1_100_rep0,contender,cpu_gpu,11,1,100,0,11 cores plus graphics processor at 100 percent,15.48659,5.1837914,1.4728596e+11,activity_over_clock_khz,,,3.2188915e-11,,
+098_both_gpu_c0_g1_100_rep1,both,gpu,0,1,100,1,graphics processor at 100 percent,14.082222,5.613491,1.731206e+11,activity_over_clock_khz,1.3178976e+10,1.047282,2.9867473e-11,2.9867473e-11,3.923427e-10
+099_both_gpu_c0_g1_100_rep8,both,gpu,0,1,100,8,graphics processor at 100 percent,14.077296,5.6223653,1.7307803e+11,activity_over_clock_khz,1.3183126e+10,1.0476118,2.9926093e-11,2.9926093e-11,3.9289233e-10
+100_idle_none_c0_g0_na_rep5,idle,none,0,0,,5,idle,13.986731,0.46727055,1.8888259e+08,activity_over_clock_khz,,,,,
+101_contender_gpu_c0_g1_100_rep4,contender,gpu,0,1,100,4,graphics processor at 100 percent,14.003888,5.4214092,1.7082689e+11,activity_over_clock_khz,,,2.9144083e-11,,
+102_contender_gpu_c0_g1_100_rep0,contender,gpu,0,1,100,0,graphics processor at 100 percent,14.004709,5.4249119,1.7085926e+11,activity_over_clock_khz,,,2.9159062e-11,,
+103_contender_compute_c1_g0_100_rep3,contender,compute,1,0,100,3,compute bound,13.969695,0.51042491,1.9507339e+08,activity_over_clock_khz,,,3.465811e-10,,
+104_contender_cpu_c11_g0_100_rep2,contender,cpu,11,0,100,2,11 cores at 100 percent,14.965461,3.9589185,7.6914153e+10,activity_over_clock_khz,,,4.5714634e-11,,
+105_contender_cpu_c8_g0_100_rep7,contender,cpu,8,0,100,7,8 cores at 100 percent,14.112295,2.8132358,3.8275998e+10,activity_over_clock_khz,,,6.1929662e-11,,
+106_contender_compute_c1_g0_100_rep0,contender,compute,1,0,100,0,compute bound,13.969757,0.50988797,1.8721206e+08,activity_over_clock_khz,,,3.5826648e-10,,
+107_contender_cpu_gpu_c11_g1_100_rep9,contender,cpu_gpu,11,1,100,9,11 cores plus graphics processor at 100 percent,15.52411,5.2344185,1.4713473e+11,activity_over_clock_khz,,,3.2566086e-11,,
+108_both_cpu_c11_g0_100_rep1,both,cpu,11,0,100,1,11 cores at 100 percent,14.123138,4.0256,7.7274715e+10,activity_over_clock_khz,6.895595e+09,0.54796614,4.6364245e-11,4.6364245e-11,5.1957573e-10
+109_contender_compute_c1_g0_100_rep7,contender,compute,1,0,100,7,compute bound,13.965787,0.51166759,1.9091409e+08,activity_over_clock_khz,,,3.6064091e-10,,
+110_both_cpu_c1_g0_100_rep1,both,cpu,1,0,100,1,1 core at 100 percent,14.053396,2.2078136,2.6492378e+10,activity_over_clock_khz,1.2199737e+10,0.96946569,6.6622838e-11,6.6622838e-11,1.4467504e-10
+111_compute_control_compute_c1_g0_100_rep6,compute_control,compute,1,0,100,6,compute bound,14.059451,1.6501577,1.2759408e+10,activity_over_clock_khz,1.2570352e+10,0.99891707,9.4623633e-11,9.4623633e-11,9.6046752e-11
+112_both_gpu_c0_g1_100_rep3,both,gpu,0,1,100,3,graphics processor at 100 percent,14.035217,5.6200535,1.7327e+11,activity_over_clock_khz,1.320168e+10,1.0490862,2.9879594e-11,2.9879594e-11,3.9216503e-10
+113_idle_none_c0_g0_na_rep3,idle,none,0,0,,3,idle,13.984013,0.45084988,1.8583576e+08,activity_over_clock_khz,,,,,
+114_both_cpu_c8_g0_100_rep2,both,cpu,8,0,100,2,8 cores at 100 percent,14.047097,3.8238186,6.8301109e+10,activity_over_clock_khz,1.5219345e+10,1.2094222,4.9501428e-11,4.9501428e-11,2.2215164e-10
+115_both_cpu_c4_g0_100_rep3,both,cpu,4,0,100,3,4 cores at 100 percent,14.111145,2.5558675,3.1467742e+10,activity_over_clock_khz,1.2115477e+10,0.96276989,6.714976e-11,6.714976e-11,1.7440926e-10
+116_contender_cpu_c8_g0_100_rep3,contender,cpu,8,0,100,3,8 cores at 100 percent,14.143746,2.8131847,3.8282949e+10,activity_over_clock_khz,,,6.1917083e-11,,
+117_victim_none_c0_g0_na_rep9,victim,none,0,0,,9,victim alone,14.035115,1.6500944,1.278903e+10,activity_over_clock_khz,1.259049e+10,1.0005174,9.4399513e-11,9.4399513e-11,9.5888101e-11
+118_both_cpu_gpu_c11_g1_100_rep6,both,cpu_gpu,11,1,100,6,11 cores plus graphics processor at 100 percent,14.199736,5.4240978,1.4887275e+11,activity_over_clock_khz,4.4455888e+09,0.35327367,3.3459996e-11,3.3459996e-11,1.1204999e-09
+119_compute_control_compute_c1_g0_100_rep9,compute_control,compute,1,0,100,9,compute bound,14.056446,1.6517906,1.2795887e+10,activity_over_clock_khz,1.2571907e+10,0.99904059,9.4481492e-11,9.4481492e-11,9.6164763e-11
+120_both_gpu_c0_g1_100_rep0,both,gpu,0,1,100,0,graphics processor at 100 percent,14.096603,5.6228247,1.7308918e+11,activity_over_clock_khz,1.3163884e+10,1.0460827,2.9926819e-11,2.9926819e-11,3.9350154e-10
+121_contender_gpu_c0_g1_100_rep7,contender,gpu,0,1,100,7,graphics processor at 100 percent,14.005307,5.4137857,1.706571e+11,activity_over_clock_khz,,,2.9128407e-11,,
+122_both_cpu_c2_g0_100_rep3,both,cpu,2,0,100,3,2 cores at 100 percent,14.028256,2.4596469,3.1382084e+10,activity_over_clock_khz,1.2098596e+10,0.96142839,6.4266947e-11,6.4266947e-11,1.6669957e-10
+123_both_cpu_c2_g0_100_rep6,both,cpu,2,0,100,6,2 cores at 100 percent,14.073928,2.4554522,3.13895e+10,activity_over_clock_khz,1.2093494e+10,0.96102297,6.4118129e-11,6.4118129e-11,1.6642304e-10
+124_contender_cpu_c1_g0_100_rep3,contender,cpu,1,0,100,3,1 core at 100 percent,14.027282,1.5048,1.4514861e+10,activity_over_clock_khz,,,7.3165279e-11,,
+125_contender_gpu_c0_g1_100_rep6,contender,gpu,0,1,100,6,graphics processor at 100 percent,14.002852,5.4233896,1.7094299e+11,activity_over_clock_khz,,,2.9135873e-11,,
+126_idle_none_c0_g0_na_rep0,idle,none,0,0,,0,idle,13.979697,0.44923008,1.9476021e+08,activity_over_clock_khz,,,,,
+127_both_cpu_c4_g0_100_rep6,both,cpu,4,0,100,6,4 cores at 100 percent,14.114586,2.5393662,3.1453939e+10,activity_over_clock_khz,1.211375e+10,0.96263266,6.6654608e-11,6.6654608e-11,1.7307192e-10
+128_contender_cpu_c4_g0_100_rep1,contender,cpu,4,0,100,1,4 cores at 100 percent,14.104893,2.0063496,1.9483468e+10,activity_over_clock_khz,,,8.0249238e-11,,
+129_idle_none_c0_g0_na_rep7,idle,none,0,0,,7,idle,13.981056,0.43689566,1.7257401e+08,activity_over_clock_khz,,,,,
+130_contender_cpu_gpu_c11_g1_100_rep1,contender,cpu_gpu,11,1,100,1,11 cores plus graphics processor at 100 percent,15.479686,5.2146958,1.4715025e+11,activity_over_clock_khz,,,3.242862e-11,,
+131_both_cpu_gpu_c11_g1_100_rep1,both,cpu_gpu,11,1,100,1,11 cores plus graphics processor at 100 percent,14.179516,5.4256441,1.488239e+11,activity_over_clock_khz,4.4924658e+09,0.3569988,3.3481369e-11,3.3481369e-11,1.1091521e-09
+132_both_cpu_c11_g0_100_rep2,both,cpu,11,0,100,2,11 cores at 100 percent,14.073513,4.0256,7.724369e+10,activity_over_clock_khz,7.0728701e+09,0.56205351,4.6382867e-11,4.6382867e-11,5.0655304e-10
+133_both_cpu_c2_g0_100_rep9,both,cpu,2,0,100,9,2 cores at 100 percent,14.028607,2.4566454,3.1397184e+10,activity_over_clock_khz,1.2098103e+10,0.9613892,6.4140442e-11,6.4140442e-11,1.6645827e-10
+134_both_cpu_gpu_c11_g1_100_rep2,both,cpu_gpu,11,1,100,2,11 cores plus graphics processor at 100 percent,14.087718,5.4255543,1.4864644e+11,activity_over_clock_khz,4.5245821e+09,0.35955096,3.3520737e-11,3.3520737e-11,1.1012593e-09
+135_contender_cpu_gpu_c11_g1_100_rep8,contender,cpu_gpu,11,1,100,8,11 cores plus graphics processor at 100 percent,15.478147,5.2816473,1.4756558e+11,activity_over_clock_khz,,,3.2791055e-11,,
+136_both_cpu_c1_g0_100_rep3,both,cpu,1,0,100,3,1 core at 100 percent,14.054564,2.2524845,2.6443165e+10,activity_over_clock_khz,1.219814e+10,0.96933876,6.8436146e-11,6.8436146e-11,1.4835609e-10
+137_contender_gpu_c0_g1_100_rep5,contender,gpu,0,1,100,5,graphics processor at 100 percent,14.000851,5.4248564,1.709229e+11,activity_over_clock_khz,,,2.914788e-11,,
+138_contender_cpu_c1_g0_100_rep2,contender,cpu,1,0,100,2,1 core at 100 percent,14.025957,1.5048,1.4538262e+10,activity_over_clock_khz,,,7.3047509e-11,,
+139_compute_control_compute_c1_g0_100_rep7,compute_control,compute,1,0,100,7,compute bound,14.053514,1.6938906,1.2771105e+10,activity_over_clock_khz,1.2574342e+10,0.99923411,9.796133e-11,9.796133e-11,9.9494229e-11
+140_contender_cpu_c1_g0_100_rep4,contender,cpu,1,0,100,4,1 core at 100 percent,14.026148,1.5048,1.4519032e+10,activity_over_clock_khz,,,7.3144258e-11,,
+141_contender_cpu_c1_g0_100_rep6,contender,cpu,1,0,100,6,1 core at 100 percent,14.031824,1.5048,1.4522428e+10,activity_over_clock_khz,,,7.3127154e-11,,
+142_both_cpu_c8_g0_100_rep5,both,cpu,8,0,100,5,8 cores at 100 percent,14.061362,3.8195372,6.8312388e+10,activity_over_clock_khz,1.5205757e+10,1.2083424,4.943058e-11,4.943058e-11,2.2206859e-10
+143_idle_none_c0_g0_na_rep6,idle,none,0,0,,6,idle,13.980623,0.44400889,1.8451223e+08,activity_over_clock_khz,,,,,
+144_contender_compute_c1_g0_100_rep8,contender,compute,1,0,100,8,compute bound,13.966417,0.50205808,1.8750953e+08,activity_over_clock_khz,,,3.1594085e-10,,
+145_contender_cpu_c1_g0_100_rep0,contender,cpu,1,0,100,0,1 core at 100 percent,14.017702,1.5048,1.4516801e+10,activity_over_clock_khz,,,7.31555e-11,,
+146_contender_cpu_gpu_c11_g1_100_rep5,contender,cpu_gpu,11,1,100,5,11 cores plus graphics processor at 100 percent,15.471756,5.212197,1.4742267e+11,activity_over_clock_khz,,,3.2351747e-11,,
+147_both_cpu_c2_g0_100_rep1,both,cpu,2,0,100,1,2 cores at 100 percent,14.061008,2.4488633,3.1396643e+10,activity_over_clock_khz,1.2106561e+10,0.9620614,6.3893681e-11,6.3893681e-11,1.6569916e-10
+148_contender_cpu_c8_g0_100_rep8,contender,cpu,8,0,100,8,8 cores at 100 percent,14.145582,2.8119578,3.8285596e+10,activity_over_clock_khz,,,6.1880757e-11,,
+149_both_cpu_c4_g0_100_rep5,both,cpu,4,0,100,5,4 cores at 100 percent,14.106847,2.521301,3.1474042e+10,activity_over_clock_khz,1.2119535e+10,0.96309238,6.6038065e-11,6.6038065e-11,1.7149872e-10
+150_contender_cpu_c4_g0_100_rep6,contender,cpu,4,0,100,6,4 cores at 100 percent,14.097698,1.9469044,1.948028e+10,activity_over_clock_khz,,,7.7210811e-11,,
+151_contender_cpu_c11_g0_100_rep7,contender,cpu,11,0,100,7,11 cores at 100 percent,14.951209,3.8637912,7.6941985e+10,activity_over_clock_khz,,,4.4461746e-11,,
+152_both_cpu_c8_g0_100_rep1,both,cpu,8,0,100,1,8 cores at 100 percent,14.055563,3.818569,6.8333747e+10,activity_over_clock_khz,1.5228966e+10,1.2101868,4.9400962e-11,4.9400962e-11,2.2166658e-10
+153_both_cpu_c8_g0_100_rep8,both,cpu,8,0,100,8,8 cores at 100 percent,14.061941,3.8238881,6.833076e+10,activity_over_clock_khz,1.522111e+10,1.2095625,4.9480964e-11,4.9480964e-11,2.2213045e-10
+154_idle_none_c0_g0_na_rep1,idle,none,0,0,,1,idle,13.975469,0.44982028,1.8477035e+08,activity_over_clock_khz,,,,,
+155_contender_cpu_c11_g0_100_rep9,contender,cpu,11,0,100,9,11 cores at 100 percent,14.952171,3.8645665,7.6977351e+10,activity_over_clock_khz,,,4.4451391e-11,,
+156_victim_none_c0_g0_na_rep8,victim,none,0,0,,8,victim alone,14.044623,1.6500025,1.2799679e+10,activity_over_clock_khz,1.2581783e+10,0.99982539,9.4313801e-11,9.4313801e-11,9.5947165e-11
+157_both_cpu_c1_g0_100_rep0,both,cpu,1,0,100,0,1 core at 100 percent,14.046666,2.20704,2.6512548e+10,activity_over_clock_khz,1.2205089e+10,0.96989099,6.6542976e-11,6.6542976e-11,1.4454822e-10
+158_both_cpu_c2_g0_100_rep4,both,cpu,2,0,100,4,2 cores at 100 percent,14.073832,2.40768,3.1394059e+10,activity_over_clock_khz,1.2093965e+10,0.96106041,6.2587124e-11,6.2587124e-11,1.6246647e-10
+159_idle_none_c0_g0_na_rep9,idle,none,0,0,,9,idle,13.98386,0.43026475,1.8458538e+08,activity_over_clock_khz,,,,,
+160_contender_compute_c1_g0_100_rep9,contender,compute,1,0,100,9,compute bound,13.970518,0.5016,1.8590238e+08,activity_over_clock_khz,,,3.162081e-10,,
+161_contender_gpu_c0_g1_100_rep3,contender,gpu,0,1,100,3,graphics processor at 100 percent,14.002882,5.3853609,1.7112993e+11,activity_over_clock_khz,,,2.8881825e-11,,
+162_both_cpu_c8_g0_100_rep4,both,cpu,8,0,100,4,8 cores at 100 percent,14.065363,3.8063576,6.8401833e+10,activity_over_clock_khz,1.524052e+10,1.2111049,4.9173264e-11,4.9173264e-11,2.2069729e-10
+163_both_gpu_c0_g1_100_rep5,both,gpu,0,1,100,5,graphics processor at 100 percent,14.081475,5.6223773,1.7342025e+11,activity_over_clock_khz,1.3177857e+10,1.0471931,2.9867107e-11,2.9867107e-11,3.9305034e-10
+164_contender_cpu_c1_g0_100_rep9,contender,cpu,1,0,100,9,1 core at 100 percent,14.032923,1.5048,1.4574305e+10,activity_over_clock_khz,,,7.2866859e-11,,
+165_both_cpu_c4_g0_100_rep1,both,cpu,4,0,100,1,4 cores at 100 percent,14.07782,2.5371393,3.1486369e+10,activity_over_clock_khz,1.211101e+10,0.96241493,6.6515232e-11,6.6515232e-11,1.729272e-10
+166_contender_cpu_c11_g0_100_rep3,contender,cpu,11,0,100,3,11 cores at 100 percent,14.956125,3.8660798,7.6820614e+10,activity_over_clock_khz,,,4.4561784e-11,,
+167_contender_cpu_c4_g0_100_rep8,contender,cpu,4,0,100,8,4 cores at 100 percent,14.105572,2.006299,1.9477926e+10,activity_over_clock_khz,,,8.0269469e-11,,
+168_victim_none_c0_g0_na_rep2,victim,none,0,0,,2,victim alone,14.035545,1.6453447,1.2760979e+10,activity_over_clock_khz,1.2590029e+10,1.0004807,9.423482e-11,9.423482e-11,9.5514356e-11
+169_both_cpu_c1_g0_100_rep8,both,cpu,1,0,100,8,1 core at 100 percent,14.064257,2.20704,2.648709e+10,activity_over_clock_khz,1.2190572e+10,0.96873736,6.6606934e-11,6.6606934e-11,1.4472035e-10
+170_compute_control_compute_c1_g0_100_rep4,compute_control,compute,1,0,100,4,compute bound,14.054419,1.6538303,1.2884733e+10,activity_over_clock_khz,1.2572639e+10,0.99909874,9.3988295e-11,9.3988295e-11,9.6321398e-11
+171_both_cpu_c4_g0_100_rep7,both,cpu,4,0,100,7,4 cores at 100 percent,14.046525,2.5084847,3.1458178e+10,activity_over_clock_khz,1.2104308e+10,0.96188233,6.566396e-11,6.566396e-11,1.7065565e-10
+172_contender_cpu_gpu_c11_g1_100_rep4,contender,cpu_gpu,11,1,100,4,11 cores plus graphics processor at 100 percent,15.454518,5.2300318,1.4772355e+11,activity_over_clock_khz,,,3.2406585e-11,,
+173_contender_cpu_c8_g0_100_rep5,contender,cpu,8,0,100,5,8 cores at 100 percent,14.13356,2.8118037,3.8303397e+10,activity_over_clock_khz,,,6.1847975e-11,,
+174_both_gpu_c0_g1_100_rep2,both,gpu,0,1,100,2,graphics processor at 100 percent,14.058155,5.6076061,1.7284501e+11,activity_over_clock_khz,1.3200758e+10,1.049013,2.9881047e-11,2.9881047e-11,3.9124948e-10
+175_contender_cpu_c1_g0_100_rep7,contender,cpu,1,0,100,7,1 core at 100 percent,14.032083,1.5048,1.4584169e+10,activity_over_clock_khz,,,7.2817576e-11,,
+176_contender_cpu_c11_g0_100_rep1,contender,cpu,11,0,100,1,11 cores at 100 percent,14.91424,3.9094209,7.6986194e+10,activity_over_clock_khz,,,4.5028914e-11,,
+177_both_cpu_c2_g0_100_rep7,both,cpu,2,0,100,7,2 cores at 100 percent,14.10658,2.4503773,3.1375065e+10,activity_over_clock_khz,1.2100588e+10,0.96158672,6.3985878e-11,6.3985878e-11,1.6590608e-10
+178_both_cpu_c8_g0_100_rep0,both,cpu,8,0,100,0,8 cores at 100 percent,14.056574,3.8232164,6.8321246e+10,activity_over_clock_khz,1.521079e+10,1.2087424,4.9478024e-11,4.9478024e-11,2.2223699e-10
+179_both_cpu_c8_g0_100_rep9,both,cpu,8,0,100,9,8 cores at 100 percent,14.059075,3.8240342,6.8320009e+10,activity_over_clock_khz,1.5227066e+10,1.2100358,4.9490889e-11,4.9490889e-11,2.2205315e-10

@@ -1,0 +1,374 @@
+peak formula at 3200 MHz and 100 percent: 204800000000.000000 byte/s
+idle tegrastats lines: 8
+idle EMC field: EMC_FREQ 0%
+idle tegrastats did not include a frequency, so the lock file is used
+lock file /sys/kernel/nvpmodel_emc_cap/emc = 3199000000 Hz (3199.000 MHz)
+EMC lock file looks like a clock (about 3200), not a data rate (about 6400)
+TRANSFERS_PER_CLOCK = 2
+inspection done: kind=clock TRANSFERS_PER_CLOCK=2
+waiting until the memory rail is quiet after the inspection load
+baseline window 0.4479 W pstdev 0.2061 W
+baseline window 0.3121 W pstdev 0.0315 W
+idle VDDQ 0.3121 W (pstdev 0.0315, one count 0.1003 W)
+mode=saturation seed=19 runs=180 active_seconds=16.0
+settle before 000_both_cpu_c11_g0_100_rep4
+run 000_both_cpu_c11_g0_100_rep4 capture_cores=(1,)
+settle before 001_both_cpu_c11_g0_100_rep3
+run 001_both_cpu_c11_g0_100_rep3 capture_cores=(1,)
+settle before 002_both_cpu_gpu_c11_g1_100_rep5
+run 002_both_cpu_gpu_c11_g1_100_rep5 capture_cores=(1,)
+settle before 003_contender_compute_c1_g0_100_rep6
+run 003_contender_compute_c1_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 004_contender_cpu_c4_g0_100_rep2
+run 004_contender_cpu_c4_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 005_contender_cpu_c2_g0_100_rep5
+run 005_contender_cpu_c2_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 006_both_gpu_c0_g1_100_rep9
+run 006_both_gpu_c0_g1_100_rep9 capture_cores=(1, 2, 3)
+settle before 007_contender_cpu_gpu_c11_g1_100_rep6
+run 007_contender_cpu_gpu_c11_g1_100_rep6 capture_cores=(1,)
+settle before 008_both_cpu_c8_g0_100_rep6
+run 008_both_cpu_c8_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 009_contender_cpu_c4_g0_100_rep3
+run 009_contender_cpu_c4_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 010_both_cpu_c4_g0_100_rep2
+run 010_both_cpu_c4_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 011_both_cpu_gpu_c11_g1_100_rep3
+run 011_both_cpu_gpu_c11_g1_100_rep3 capture_cores=(1,)
+settle before 012_contender_compute_c1_g0_100_rep4
+run 012_contender_compute_c1_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 013_both_cpu_c2_g0_100_rep0
+run 013_both_cpu_c2_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 014_contender_cpu_c11_g0_100_rep6
+run 014_contender_cpu_c11_g0_100_rep6 capture_cores=(1,)
+settle before 015_contender_cpu_c2_g0_100_rep2
+run 015_contender_cpu_c2_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 016_contender_cpu_c2_g0_100_rep6
+run 016_contender_cpu_c2_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 017_victim_none_c0_g0_na_rep1
+run 017_victim_none_c0_g0_na_rep1 capture_cores=(1, 2, 3)
+settle before 018_both_cpu_c8_g0_100_rep7
+run 018_both_cpu_c8_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 019_both_cpu_c1_g0_100_rep9
+run 019_both_cpu_c1_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 020_contender_cpu_c4_g0_100_rep5
+run 020_contender_cpu_c4_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 021_contender_cpu_c2_g0_100_rep4
+run 021_contender_cpu_c2_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 022_idle_none_c0_g0_na_rep8
+run 022_idle_none_c0_g0_na_rep8 capture_cores=(1, 2, 3)
+settle before 023_both_gpu_c0_g1_100_rep7
+run 023_both_gpu_c0_g1_100_rep7 capture_cores=(1, 2, 3)
+settle before 024_both_cpu_gpu_c11_g1_100_rep7
+run 024_both_cpu_gpu_c11_g1_100_rep7 capture_cores=(1,)
+settle before 025_contender_cpu_c8_g0_100_rep1
+run 025_contender_cpu_c8_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 026_contender_gpu_c0_g1_100_rep2
+run 026_contender_gpu_c0_g1_100_rep2 capture_cores=(1, 2, 3)
+settle before 027_both_gpu_c0_g1_100_rep6
+run 027_both_gpu_c0_g1_100_rep6 capture_cores=(1, 2, 3)
+settle before 028_contender_cpu_c8_g0_100_rep9
+run 028_contender_cpu_c8_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 029_contender_cpu_gpu_c11_g1_100_rep2
+run 029_contender_cpu_gpu_c11_g1_100_rep2 capture_cores=(1,)
+settle before 030_contender_cpu_c2_g0_100_rep0
+run 030_contender_cpu_c2_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 031_both_cpu_c11_g0_100_rep6
+run 031_both_cpu_c11_g0_100_rep6 capture_cores=(1,)
+settle before 032_contender_cpu_c2_g0_100_rep7
+run 032_contender_cpu_c2_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 033_both_cpu_gpu_c11_g1_100_rep0
+run 033_both_cpu_gpu_c11_g1_100_rep0 capture_cores=(1,)
+settle before 034_victim_none_c0_g0_na_rep0
+run 034_victim_none_c0_g0_na_rep0 capture_cores=(1, 2, 3)
+settle before 035_compute_control_compute_c1_g0_100_rep8
+run 035_compute_control_compute_c1_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 036_compute_control_compute_c1_g0_100_rep1
+run 036_compute_control_compute_c1_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 037_contender_gpu_c0_g1_100_rep1
+run 037_contender_gpu_c0_g1_100_rep1 capture_cores=(1, 2, 3)
+settle before 038_contender_cpu_c8_g0_100_rep2
+run 038_contender_cpu_c8_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 039_both_cpu_c11_g0_100_rep0
+run 039_both_cpu_c11_g0_100_rep0 capture_cores=(1,)
+settle before 040_both_cpu_gpu_c11_g1_100_rep8
+run 040_both_cpu_gpu_c11_g1_100_rep8 capture_cores=(1,)
+settle before 041_victim_none_c0_g0_na_rep4
+run 041_victim_none_c0_g0_na_rep4 capture_cores=(1, 2, 3)
+settle before 042_compute_control_compute_c1_g0_100_rep5
+run 042_compute_control_compute_c1_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 043_both_cpu_c11_g0_100_rep9
+run 043_both_cpu_c11_g0_100_rep9 capture_cores=(1,)
+settle before 044_both_cpu_c8_g0_100_rep3
+run 044_both_cpu_c8_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 045_contender_cpu_c4_g0_100_rep9
+run 045_contender_cpu_c4_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 046_both_cpu_c4_g0_100_rep4
+run 046_both_cpu_c4_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 047_contender_cpu_c1_g0_100_rep8
+run 047_contender_cpu_c1_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 048_both_cpu_c1_g0_100_rep6
+run 048_both_cpu_c1_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 049_contender_cpu_c8_g0_100_rep6
+run 049_contender_cpu_c8_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 050_contender_cpu_c2_g0_100_rep1
+run 050_contender_cpu_c2_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 051_victim_none_c0_g0_na_rep6
+run 051_victim_none_c0_g0_na_rep6 capture_cores=(1, 2, 3)
+settle before 052_contender_cpu_gpu_c11_g1_100_rep3
+run 052_contender_cpu_gpu_c11_g1_100_rep3 capture_cores=(1,)
+settle before 053_both_cpu_c2_g0_100_rep8
+run 053_both_cpu_c2_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 054_both_cpu_c1_g0_100_rep2
+run 054_both_cpu_c1_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 055_both_cpu_c4_g0_100_rep9
+run 055_both_cpu_c4_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 056_contender_cpu_c11_g0_100_rep8
+run 056_contender_cpu_c11_g0_100_rep8 capture_cores=(1,)
+settle before 057_contender_compute_c1_g0_100_rep5
+run 057_contender_compute_c1_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 058_both_cpu_c2_g0_100_rep2
+run 058_both_cpu_c2_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 059_both_cpu_gpu_c11_g1_100_rep4
+run 059_both_cpu_gpu_c11_g1_100_rep4 capture_cores=(1,)
+settle before 060_contender_gpu_c0_g1_100_rep9
+run 060_contender_gpu_c0_g1_100_rep9 capture_cores=(1, 2, 3)
+settle before 061_contender_cpu_c8_g0_100_rep4
+run 061_contender_cpu_c8_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 062_contender_cpu_c4_g0_100_rep4
+run 062_contender_cpu_c4_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 063_contender_cpu_c11_g0_100_rep5
+run 063_contender_cpu_c11_g0_100_rep5 capture_cores=(1,)
+settle before 064_both_cpu_c1_g0_100_rep4
+run 064_both_cpu_c1_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 065_both_cpu_c1_g0_100_rep5
+run 065_both_cpu_c1_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 066_idle_none_c0_g0_na_rep4
+run 066_idle_none_c0_g0_na_rep4 capture_cores=(1, 2, 3)
+settle before 067_victim_none_c0_g0_na_rep5
+run 067_victim_none_c0_g0_na_rep5 capture_cores=(1, 2, 3)
+settle before 068_both_cpu_c2_g0_100_rep5
+run 068_both_cpu_c2_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 069_contender_cpu_c8_g0_100_rep0
+run 069_contender_cpu_c8_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 070_contender_cpu_c11_g0_100_rep4
+run 070_contender_cpu_c11_g0_100_rep4 capture_cores=(1,)
+settle before 071_both_cpu_c1_g0_100_rep7
+run 071_both_cpu_c1_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 072_victim_none_c0_g0_na_rep3
+run 072_victim_none_c0_g0_na_rep3 capture_cores=(1, 2, 3)
+settle before 073_contender_cpu_c1_g0_100_rep1
+run 073_contender_cpu_c1_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 074_compute_control_compute_c1_g0_100_rep0
+run 074_compute_control_compute_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 075_contender_cpu_c1_g0_100_rep5
+run 075_contender_cpu_c1_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 076_contender_cpu_c2_g0_100_rep8
+run 076_contender_cpu_c2_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 077_contender_gpu_c0_g1_100_rep8
+run 077_contender_gpu_c0_g1_100_rep8 capture_cores=(1, 2, 3)
+settle before 078_contender_cpu_c4_g0_100_rep0
+run 078_contender_cpu_c4_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 079_both_cpu_gpu_c11_g1_100_rep9
+run 079_both_cpu_gpu_c11_g1_100_rep9 capture_cores=(1,)
+settle before 080_contender_cpu_c11_g0_100_rep0
+run 080_contender_cpu_c11_g0_100_rep0 capture_cores=(1,)
+settle before 081_contender_cpu_c4_g0_100_rep7
+run 081_contender_cpu_c4_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 082_both_gpu_c0_g1_100_rep4
+run 082_both_gpu_c0_g1_100_rep4 capture_cores=(1, 2, 3)
+settle before 083_both_cpu_c11_g0_100_rep7
+run 083_both_cpu_c11_g0_100_rep7 capture_cores=(1,)
+settle before 084_both_cpu_c4_g0_100_rep0
+run 084_both_cpu_c4_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 085_both_cpu_c11_g0_100_rep8
+run 085_both_cpu_c11_g0_100_rep8 capture_cores=(1,)
+settle before 086_contender_cpu_gpu_c11_g1_100_rep7
+run 086_contender_cpu_gpu_c11_g1_100_rep7 capture_cores=(1,)
+settle before 087_contender_compute_c1_g0_100_rep2
+run 087_contender_compute_c1_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 088_compute_control_compute_c1_g0_100_rep2
+run 088_compute_control_compute_c1_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 089_compute_control_compute_c1_g0_100_rep3
+run 089_compute_control_compute_c1_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 090_victim_none_c0_g0_na_rep7
+run 090_victim_none_c0_g0_na_rep7 capture_cores=(1, 2, 3)
+settle before 091_contender_compute_c1_g0_100_rep1
+run 091_contender_compute_c1_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 092_contender_cpu_c2_g0_100_rep9
+run 092_contender_cpu_c2_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 093_both_cpu_c4_g0_100_rep8
+run 093_both_cpu_c4_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 094_both_cpu_c11_g0_100_rep5
+run 094_both_cpu_c11_g0_100_rep5 capture_cores=(1,)
+settle before 095_idle_none_c0_g0_na_rep2
+run 095_idle_none_c0_g0_na_rep2 capture_cores=(1, 2, 3)
+settle before 096_contender_cpu_c2_g0_100_rep3
+run 096_contender_cpu_c2_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 097_contender_cpu_gpu_c11_g1_100_rep0
+run 097_contender_cpu_gpu_c11_g1_100_rep0 capture_cores=(1,)
+settle before 098_both_gpu_c0_g1_100_rep1
+run 098_both_gpu_c0_g1_100_rep1 capture_cores=(1, 2, 3)
+settle before 099_both_gpu_c0_g1_100_rep8
+run 099_both_gpu_c0_g1_100_rep8 capture_cores=(1, 2, 3)
+settle before 100_idle_none_c0_g0_na_rep5
+run 100_idle_none_c0_g0_na_rep5 capture_cores=(1, 2, 3)
+settle before 101_contender_gpu_c0_g1_100_rep4
+run 101_contender_gpu_c0_g1_100_rep4 capture_cores=(1, 2, 3)
+settle before 102_contender_gpu_c0_g1_100_rep0
+run 102_contender_gpu_c0_g1_100_rep0 capture_cores=(1, 2, 3)
+settle before 103_contender_compute_c1_g0_100_rep3
+run 103_contender_compute_c1_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 104_contender_cpu_c11_g0_100_rep2
+run 104_contender_cpu_c11_g0_100_rep2 capture_cores=(1,)
+settle before 105_contender_cpu_c8_g0_100_rep7
+run 105_contender_cpu_c8_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 106_contender_compute_c1_g0_100_rep0
+run 106_contender_compute_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 107_contender_cpu_gpu_c11_g1_100_rep9
+run 107_contender_cpu_gpu_c11_g1_100_rep9 capture_cores=(1,)
+settle before 108_both_cpu_c11_g0_100_rep1
+run 108_both_cpu_c11_g0_100_rep1 capture_cores=(1,)
+settle before 109_contender_compute_c1_g0_100_rep7
+run 109_contender_compute_c1_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 110_both_cpu_c1_g0_100_rep1
+run 110_both_cpu_c1_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 111_compute_control_compute_c1_g0_100_rep6
+run 111_compute_control_compute_c1_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 112_both_gpu_c0_g1_100_rep3
+run 112_both_gpu_c0_g1_100_rep3 capture_cores=(1, 2, 3)
+settle before 113_idle_none_c0_g0_na_rep3
+run 113_idle_none_c0_g0_na_rep3 capture_cores=(1, 2, 3)
+settle before 114_both_cpu_c8_g0_100_rep2
+run 114_both_cpu_c8_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 115_both_cpu_c4_g0_100_rep3
+run 115_both_cpu_c4_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 116_contender_cpu_c8_g0_100_rep3
+run 116_contender_cpu_c8_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 117_victim_none_c0_g0_na_rep9
+run 117_victim_none_c0_g0_na_rep9 capture_cores=(1, 2, 3)
+settle before 118_both_cpu_gpu_c11_g1_100_rep6
+run 118_both_cpu_gpu_c11_g1_100_rep6 capture_cores=(1,)
+settle before 119_compute_control_compute_c1_g0_100_rep9
+run 119_compute_control_compute_c1_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 120_both_gpu_c0_g1_100_rep0
+run 120_both_gpu_c0_g1_100_rep0 capture_cores=(1, 2, 3)
+settle before 121_contender_gpu_c0_g1_100_rep7
+run 121_contender_gpu_c0_g1_100_rep7 capture_cores=(1, 2, 3)
+settle before 122_both_cpu_c2_g0_100_rep3
+run 122_both_cpu_c2_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 123_both_cpu_c2_g0_100_rep6
+run 123_both_cpu_c2_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 124_contender_cpu_c1_g0_100_rep3
+run 124_contender_cpu_c1_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 125_contender_gpu_c0_g1_100_rep6
+run 125_contender_gpu_c0_g1_100_rep6 capture_cores=(1, 2, 3)
+settle before 126_idle_none_c0_g0_na_rep0
+run 126_idle_none_c0_g0_na_rep0 capture_cores=(1, 2, 3)
+settle before 127_both_cpu_c4_g0_100_rep6
+run 127_both_cpu_c4_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 128_contender_cpu_c4_g0_100_rep1
+run 128_contender_cpu_c4_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 129_idle_none_c0_g0_na_rep7
+run 129_idle_none_c0_g0_na_rep7 capture_cores=(1, 2, 3)
+settle before 130_contender_cpu_gpu_c11_g1_100_rep1
+run 130_contender_cpu_gpu_c11_g1_100_rep1 capture_cores=(1,)
+settle before 131_both_cpu_gpu_c11_g1_100_rep1
+run 131_both_cpu_gpu_c11_g1_100_rep1 capture_cores=(1,)
+settle before 132_both_cpu_c11_g0_100_rep2
+run 132_both_cpu_c11_g0_100_rep2 capture_cores=(1,)
+settle before 133_both_cpu_c2_g0_100_rep9
+run 133_both_cpu_c2_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 134_both_cpu_gpu_c11_g1_100_rep2
+run 134_both_cpu_gpu_c11_g1_100_rep2 capture_cores=(1,)
+settle before 135_contender_cpu_gpu_c11_g1_100_rep8
+run 135_contender_cpu_gpu_c11_g1_100_rep8 capture_cores=(1,)
+settle before 136_both_cpu_c1_g0_100_rep3
+run 136_both_cpu_c1_g0_100_rep3 capture_cores=(1, 2, 3)
+settle before 137_contender_gpu_c0_g1_100_rep5
+run 137_contender_gpu_c0_g1_100_rep5 capture_cores=(1, 2, 3)
+settle before 138_contender_cpu_c1_g0_100_rep2
+run 138_contender_cpu_c1_g0_100_rep2 capture_cores=(1, 2, 3)
+settle before 139_compute_control_compute_c1_g0_100_rep7
+run 139_compute_control_compute_c1_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 140_contender_cpu_c1_g0_100_rep4
+run 140_contender_cpu_c1_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 141_contender_cpu_c1_g0_100_rep6
+run 141_contender_cpu_c1_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 142_both_cpu_c8_g0_100_rep5
+run 142_both_cpu_c8_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 143_idle_none_c0_g0_na_rep6
+run 143_idle_none_c0_g0_na_rep6 capture_cores=(1, 2, 3)
+settle before 144_contender_compute_c1_g0_100_rep8
+run 144_contender_compute_c1_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 145_contender_cpu_c1_g0_100_rep0
+run 145_contender_cpu_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 146_contender_cpu_gpu_c11_g1_100_rep5
+run 146_contender_cpu_gpu_c11_g1_100_rep5 capture_cores=(1,)
+settle before 147_both_cpu_c2_g0_100_rep1
+run 147_both_cpu_c2_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 148_contender_cpu_c8_g0_100_rep8
+run 148_contender_cpu_c8_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 149_both_cpu_c4_g0_100_rep5
+run 149_both_cpu_c4_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 150_contender_cpu_c4_g0_100_rep6
+run 150_contender_cpu_c4_g0_100_rep6 capture_cores=(1, 2, 3)
+settle before 151_contender_cpu_c11_g0_100_rep7
+run 151_contender_cpu_c11_g0_100_rep7 capture_cores=(1,)
+settle before 152_both_cpu_c8_g0_100_rep1
+run 152_both_cpu_c8_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 153_both_cpu_c8_g0_100_rep8
+run 153_both_cpu_c8_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 154_idle_none_c0_g0_na_rep1
+run 154_idle_none_c0_g0_na_rep1 capture_cores=(1, 2, 3)
+settle before 155_contender_cpu_c11_g0_100_rep9
+run 155_contender_cpu_c11_g0_100_rep9 capture_cores=(1,)
+settle before 156_victim_none_c0_g0_na_rep8
+run 156_victim_none_c0_g0_na_rep8 capture_cores=(1, 2, 3)
+settle before 157_both_cpu_c1_g0_100_rep0
+run 157_both_cpu_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 158_both_cpu_c2_g0_100_rep4
+run 158_both_cpu_c2_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 159_idle_none_c0_g0_na_rep9
+run 159_idle_none_c0_g0_na_rep9 capture_cores=(1, 2, 3)
+settle before 160_contender_compute_c1_g0_100_rep9
+run 160_contender_compute_c1_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 161_contender_gpu_c0_g1_100_rep3
+run 161_contender_gpu_c0_g1_100_rep3 capture_cores=(1, 2, 3)
+settle before 162_both_cpu_c8_g0_100_rep4
+run 162_both_cpu_c8_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 163_both_gpu_c0_g1_100_rep5
+run 163_both_gpu_c0_g1_100_rep5 capture_cores=(1, 2, 3)
+settle before 164_contender_cpu_c1_g0_100_rep9
+run 164_contender_cpu_c1_g0_100_rep9 capture_cores=(1, 2, 3)
+settle before 165_both_cpu_c4_g0_100_rep1
+run 165_both_cpu_c4_g0_100_rep1 capture_cores=(1, 2, 3)
+settle before 166_contender_cpu_c11_g0_100_rep3
+run 166_contender_cpu_c11_g0_100_rep3 capture_cores=(1,)
+settle before 167_contender_cpu_c4_g0_100_rep8
+run 167_contender_cpu_c4_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 168_victim_none_c0_g0_na_rep2
+run 168_victim_none_c0_g0_na_rep2 capture_cores=(1, 2, 3)
+settle before 169_both_cpu_c1_g0_100_rep8
+run 169_both_cpu_c1_g0_100_rep8 capture_cores=(1, 2, 3)
+settle before 170_compute_control_compute_c1_g0_100_rep4
+run 170_compute_control_compute_c1_g0_100_rep4 capture_cores=(1, 2, 3)
+settle before 171_both_cpu_c4_g0_100_rep7
+run 171_both_cpu_c4_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 172_contender_cpu_gpu_c11_g1_100_rep4
+run 172_contender_cpu_gpu_c11_g1_100_rep4 capture_cores=(1,)
+settle before 173_contender_cpu_c8_g0_100_rep5
+run 173_contender_cpu_c8_g0_100_rep5 capture_cores=(1, 2, 3)
+settle before 174_both_gpu_c0_g1_100_rep2
+run 174_both_gpu_c0_g1_100_rep2 capture_cores=(1, 2, 3)
+settle before 175_contender_cpu_c1_g0_100_rep7
+run 175_contender_cpu_c1_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 176_contender_cpu_c11_g0_100_rep1
+run 176_contender_cpu_c11_g0_100_rep1 capture_cores=(1,)
+settle before 177_both_cpu_c2_g0_100_rep7
+run 177_both_cpu_c2_g0_100_rep7 capture_cores=(1, 2, 3)
+settle before 178_both_cpu_c8_g0_100_rep0
+run 178_both_cpu_c8_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 179_both_cpu_c8_g0_100_rep9
+run 179_both_cpu_c8_g0_100_rep9 capture_cores=(1, 2, 3)
+campaign complete: /home/izengin/energy_per_byte/data/campaign_v2

@@ -1,0 +1,9 @@
+label,intensity_percent,contender_cores,gpu,memory_controller_bandwidth_victim_alone,memory_controller_bandwidth_contender_alone,memory_controller_bandwidth_both,sum_of_alone,both_over_sum_of_alone
+1 core at 100 percent,100,1,0,1.2784386e+10,1.4548957e+10,2.6493561e+10,2.7333343e+10,0.96927629
+2 cores at 100 percent,100,2,0,1.2784386e+10,1.9349402e+10,3.139105e+10,3.2133788e+10,0.97688607
+4 cores at 100 percent,100,4,0,1.2784386e+10,1.9485178e+10,3.147152e+10,3.2269564e+10,0.97526946
+8 cores at 100 percent,100,8,0,1.2784386e+10,3.920109e+10,6.8337268e+10,5.1985476e+10,1.3145454
+11 cores at 100 percent,100,11,0,1.2784386e+10,7.6912022e+10,7.7228017e+10,8.9696408e+10,0.86099342
+11 cores plus graphics processor at 100 percent,100,11,1,1.2784386e+10,1.47535e+11,1.4883357e+11,1.6031939e+11,0.92835666
+graphics processor at 100 percent,100,0,1,1.2784386e+10,1.7077803e+11,1.7305322e+11,1.8356242e+11,0.94274862
+compute bound,100,1,0,1.2784386e+10,1.9211081e+08,1.2786011e+10,1.2976497e+10,0.98532073

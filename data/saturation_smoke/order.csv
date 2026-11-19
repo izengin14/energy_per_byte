@@ -1,0 +1,13 @@
+index,condition,contender_kind,contender_cores,gpu,intensity_percent,repetition,seed
+0,idle,none,0,0,,0,18
+1,both,cpu_gpu,11,1,100,0,18
+2,contender,cpu,1,0,100,0,18
+3,contender,cpu,11,0,100,0,18
+4,contender,gpu,0,1,100,0,18
+5,both,gpu,0,1,100,0,18
+6,contender,cpu_gpu,11,1,100,0,18
+7,contender,compute,1,0,100,0,18
+8,both,cpu,1,0,100,0,18
+9,both,cpu,11,0,100,0,18
+10,victim,none,0,0,,0,18
+11,compute_control,compute,1,0,100,0,18

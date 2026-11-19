@@ -1,0 +1,21 @@
+Peak formula check: 100 percent utilization at 3200 MHz gives 204800000000.000000 byte/s.
+Transfers applied to the recorded frequency: 2 (clock, source: emc lock file).
+tegrastats rows have no frequency field; lock value 3199.000 MHz classified as clock, TRANSFERS_PER_CLOCK=2
+the frequency looks like a clock (about 3200), not a data rate (about 6400)
+Idle VDDQ power 0.44281616 W (95 percent confidence interval 0.43307931 to 0.45255302, n=10), from steady windows after dropping the first 2 seconds.
+Energy uses that steady window, which is at least 10 seconds and at least 3 sensor conversions. Per-iteration power is not used.
+System energy per byte = (VDDQ power - idle power) / memory controller bandwidth.
+Victim-attributed energy gives the victim a share of rail energy equal to victim bytes divided by memory controller bytes over the same window. Per victim byte that equals the system energy per byte.
+Naive energy per byte divides the whole rail energy by the victim bytes only.
+Victim slowdown = victim bandwidth / mean victim-alone bandwidth.
+
+Maximum memory controller bandwidth: 1.7305322e+11 byte/s (graphics processor at 100 percent, both).
+The 100 gigabyte per second goal was reached.
+
+Compute-bound control, difference from victim alone:
+system energy per byte, compute-bound contender minus victim alone: 1.5972767e-13 (95 percent confidence interval -9.8631811e-13 to 1.3057735e-12, welch degrees of freedom 17.364183)
+victim-attributed energy per byte, compute-bound contender minus victim alone: 1.5972767e-13 (95 percent confidence interval -9.8631811e-13 to 1.3057735e-12, welch degrees of freedom 17.364183)
+naive energy per byte, compute-bound contender minus victim alone: 2.4100454e-13 (95 percent confidence interval -9.140222e-13 to 1.3960313e-12, welch degrees of freedom 17.731114)
+victim slowdown, compute-bound contender minus victim alone: -0.00070381561 (95 percent confidence interval -0.0011457661 to -0.00026186516, welch degrees of freedom 15.965491)
+
+summary.csv, additivity.csv, figure1_slowdown_energy.png, figure2_attributed_vs_naive.png

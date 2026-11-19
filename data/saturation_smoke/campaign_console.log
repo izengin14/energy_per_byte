@@ -1,0 +1,38 @@
+peak formula at 3200 MHz and 100 percent: 204800000000.000000 byte/s
+idle tegrastats lines: 8
+idle EMC field: EMC_FREQ 0%
+idle tegrastats did not include a frequency, so the lock file is used
+lock file /sys/kernel/nvpmodel_emc_cap/emc = 3199000000 Hz (3199.000 MHz)
+EMC lock file looks like a clock (about 3200), not a data rate (about 6400)
+TRANSFERS_PER_CLOCK = 2
+inspection done: kind=clock TRANSFERS_PER_CLOCK=2
+waiting until the memory rail is quiet after the inspection load
+baseline window 0.4416 W pstdev 0.2085 W
+baseline window 0.3144 W pstdev 0.0343 W
+idle VDDQ 0.3144 W (pstdev 0.0343, one count 0.1003 W)
+mode=saturation seed=18 runs=12 active_seconds=16.0
+settle before 000_idle_none_c0_g0_na_rep0
+run 000_idle_none_c0_g0_na_rep0 capture_cores=(1, 2, 3)
+settle before 001_both_cpu_gpu_c11_g1_100_rep0
+run 001_both_cpu_gpu_c11_g1_100_rep0 capture_cores=(1,)
+settle before 002_contender_cpu_c1_g0_100_rep0
+run 002_contender_cpu_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 003_contender_cpu_c11_g0_100_rep0
+run 003_contender_cpu_c11_g0_100_rep0 capture_cores=(1,)
+settle before 004_contender_gpu_c0_g1_100_rep0
+run 004_contender_gpu_c0_g1_100_rep0 capture_cores=(1, 2, 3)
+settle before 005_both_gpu_c0_g1_100_rep0
+run 005_both_gpu_c0_g1_100_rep0 capture_cores=(1, 2, 3)
+settle before 006_contender_cpu_gpu_c11_g1_100_rep0
+run 006_contender_cpu_gpu_c11_g1_100_rep0 capture_cores=(1,)
+settle before 007_contender_compute_c1_g0_100_rep0
+run 007_contender_compute_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 008_both_cpu_c1_g0_100_rep0
+run 008_both_cpu_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+settle before 009_both_cpu_c11_g0_100_rep0
+run 009_both_cpu_c11_g0_100_rep0 capture_cores=(1,)
+settle before 010_victim_none_c0_g0_na_rep0
+run 010_victim_none_c0_g0_na_rep0 capture_cores=(1, 2, 3)
+settle before 011_compute_control_compute_c1_g0_100_rep0
+run 011_compute_control_compute_c1_g0_100_rep0 capture_cores=(1, 2, 3)
+campaign complete: /home/izengin/energy_per_byte/data/saturation_smoke

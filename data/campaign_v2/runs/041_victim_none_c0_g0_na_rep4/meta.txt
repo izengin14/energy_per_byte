@@ -1,0 +1,16 @@
+condition=victim
+contender_kind=none
+contender_cores=0
+gpu=0
+intensity_percent=na
+repetition=4
+victim_core=0
+contender_core_list=
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=['taskset', '-c', '0', '/home/izengin/energy_per_byte/stream_per_iter', '--ntimes', '1', '--array-size', '20000000', '--min-seconds', '4.0', '--threads', '1', '--cpu', '0', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/041_victim_none_c0_g0_na_rep4/victim.csv']
+contender_argv=
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000

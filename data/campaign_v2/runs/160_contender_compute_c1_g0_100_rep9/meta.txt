@@ -1,0 +1,16 @@
+condition=contender
+contender_kind=compute
+contender_cores=1
+gpu=0
+intensity_percent=100
+repetition=9
+victim_core=0
+contender_core_list=11
+capture_cores=1 2 3
+capture_shares_contender_core=
+victim_argv=
+contender_argv=[['taskset', '-c', '11', '/home/izengin/energy_per_byte/compute_kernel', '--seconds', '16.0', '--cpu', '11', '--output', '/home/izengin/energy_per_byte/data/campaign_v2/runs/160_contender_compute_c1_g0_100_rep9/contender_compute.csv']]
+seed=19
+mode=saturation
+capture_ok=1
+emc_hz=3199000000
